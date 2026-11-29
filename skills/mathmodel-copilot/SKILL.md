@@ -15,7 +15,7 @@ description: 数学建模竞赛助手（国赛 CUMCM、美赛 MCM/ICM、各类�
 
 ## 证据链工具
 
-`scripts/evidence.py` 只依赖 Python 标准库。下文用 `EV` 代表 `python <本技能目录>/scripts/evidence.py`。
+`scripts/evidence.py` 与本文件在同一个目录下，只依赖 Python 标准库。下文用 `EV` 代表 `python <本文件所在目录>/scripts/evidence.py`，路径直接由本文件的路径推出，不要到别处查找。
 
 | 命令 | 作用 |
 |---|---|
