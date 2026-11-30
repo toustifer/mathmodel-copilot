@@ -2,7 +2,7 @@
 
 装在 Codex 或 Claude Code 上的数学建模竞赛助手。它陪队伍走完审题、选模型、求解、检验和写论文，并用一个小工具保证**论文里的每个数字和图都能追到实际跑过的代码和数据**。
 
-> 状态：早期版本。证据链工具有单元测试；完整赛题的端到端示例还没有放进仓库。
+> 状态：早期版本。证据链工具有单元测试。[examples/cumcm2023-c](examples/cumcm2023-c/) 是一次真实运行的完整产物（2023 年国赛 C 题前两问，约 60 分钟，约 0.11 美元），连同做得不好的地方一起保留。
 
 ## 它和“一键出论文”有什么不同
 
@@ -57,7 +57,7 @@ python skills/mathmodel-copilot/scripts/evidence.py init my-contest
 cd my-contest
 
 # 脚本跑通后登记结果和图
-python ../skills/mathmodel-copilot/scripts/evidence.py record q1.rmse --value 0.12 --source code/q1.py --input data/a.csv
+python ../skills/mathmodel-copilot/scripts/evidence.py record q1.rmse --from results/q1.json --field rmse --format .3f --source code/q1.py --input data/a.csv
 python ../skills/mathmodel-copilot/scripts/evidence.py record q1.fig_fit --file figures/q1_fit.png --source code/q1.py
 
 # 检查论文，再生成终稿
@@ -65,7 +65,7 @@ python ../skills/mathmodel-copilot/scripts/evidence.py check
 python ../skills/mathmodel-copilot/scripts/evidence.py render
 ```
 
-`check` 会在这些情况下报错：论文引用了未登记的结果、引用了没有来源的图、结果登记后脚本或数据或图被改过。
+`check` 会在这些情况下报错：论文引用了未登记的结果、引用了没有来源的图、结果登记后脚本、数据、结果文件或图被改过。
 
 ## 关于竞赛规则
 

@@ -107,6 +107,63 @@ class EvidenceTest(unittest.TestCase):
             self.run_cli("record", "k", "--value", "1", "--source", str(outside)), 2
         )
 
+    def test_record_from_json_formats_and_tracks_result_file(self):
+        result = self.ws / "results" / "q1.json"
+        result.write_text('{"q1": {"rmse": 0.123456, "share": 0.4567}, "rows": [10, 20]}', encoding="utf-8")
+        base = ["--source", "code/q1.py", "--from", "results/q1.json"]
+        self.assertEqual(self.run_cli("record", "q1.rmse", *base, "--field", "q1.rmse", "--format", ".3f"), 0)
+        self.assertEqual(self.run_cli("record", "q1.share", *base, "--field", "q1.share", "--format", ".1%"), 0)
+        self.assertEqual(self.run_cli("record", "q1.rows", *base, "--field", "rows.1"), 0)
+        records = evidence.load_ledger(self.ws)["records"]
+        self.assertEqual(records["q1.rmse"]["value"], "0.123")
+        self.assertEqual(records["q1.share"]["value"], "45.7%")
+        self.assertEqual(records["q1.rows"]["value"], "20")
+        self.write_paper("RMSE {{ev:q1.rmse}}，占比 {{ev:q1.share}}，{{ev:q1.rows}} 行。\n")
+        self.assertEqual(self.run_cli("check"), 0)
+        result.write_text('{"q1": {"rmse": 0.2, "share": 0.5}, "rows": [10, 20]}', encoding="utf-8")
+        self.assertEqual(self.run_cli("check"), 1)
+
+    def test_record_from_json_rejects_bad_requests(self):
+        (self.ws / "results" / "q1.json").write_text('{"a": {"b": 1}, "s": "x"}', encoding="utf-8")
+        (self.ws / "results" / "bad.json").write_text("{", encoding="utf-8")
+        base = ["record", "k", "--source", "code/q1.py"]
+        for extra in (
+            ["--from", "results/q1.json"],
+            ["--from", "results/q1.json", "--field", "missing"],
+            ["--from", "results/q1.json", "--field", "a"],
+            ["--from", "results/q1.json", "--field", "s", "--format", ".2f"],
+            ["--from", "results/bad.json", "--field", "a"],
+            ["--from", "results/q1.json", "--field", "a.b", "--value", "1"],
+            ["--value", "1", "--format", ".2f"],
+        ):
+            self.assertEqual(self.run_cli(*base, *extra), 2, extra)
+
+    def test_workspace_option_is_accepted_after_the_command(self):
+        self.assertEqual(evidence.main(["status", "--workspace", str(self.ws)]), 0)
+        self.assertEqual(
+            evidence.main(["record", "k", "--value", "1", "--source", "code/q1.py", "--workspace", str(self.ws)]), 0
+        )
+        self.assertIn("k", evidence.load_ledger(self.ws)["records"])
+
+    def test_decide_appends_rows_and_repairs_missing_table(self):
+        args = ["decide", "--stage", "选模型", "--decision", "用 A|B", "--reason", "两行\n理由", "--by", "小王"]
+        self.assertEqual(self.run_cli(*args), 0)
+        self.assertEqual(self.run_cli(*args, "--rejected", "C"), 0)
+        lines = (self.ws / "decisions.md").read_text(encoding="utf-8").splitlines()
+        rows = [line for line in lines if line.startswith("| 20")]
+        self.assertEqual(len(rows), 2)
+        self.assertEqual(rows[0].count("|"), 7)
+        self.assertIn("| 用 A／B | — | 两行 理由 | 小王 |", rows[0])
+        self.assertIn("| C |", rows[1])
+        self.assertEqual(sum(line.startswith("| 时间") for line in lines), 1)
+
+        (self.ws / "decisions.md").write_text("# 我的记录\n\n- 随手写的\n", encoding="utf-8")
+        self.assertEqual(self.run_cli(*args), 0)
+        text = (self.ws / "decisions.md").read_text(encoding="utf-8")
+        self.assertIn("- 随手写的", text)
+        self.assertIn("| 时间 | 阶段 | 决定 |", text)
+        self.assertIn("| 小王 |", text)
+
     def test_check_without_paper_reports_error(self):
         self.assertEqual(self.run_cli("check"), 2)
 

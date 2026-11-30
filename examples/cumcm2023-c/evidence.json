@@ -1,0 +1,2065 @@
+{
+  "records": {
+    "q1.category.adjusted_eggplant_flower.corr": {
+      "inputs": [
+        {
+          "path": "data/附件1.csv",
+          "sha256": "bfe1571253e90c68c502dd9b28cef814da4ea64aa6e0e38a1a8c7f4e740198fc"
+        },
+        {
+          "path": "data/附件2.csv",
+          "sha256": "ea24b19cc8949ffeb4a278e2bf0d6a482bb053acbea37c762d492804ca25c5f4"
+        }
+      ],
+      "kind": "value",
+      "note": "控制星期、月份、趋势后的茄类与花菜类日销量相关",
+      "recorded_at": "2026-11-30T05:21:17+00:00",
+      "source": {
+        "path": "code/q1_analysis.py",
+        "sha256": "eb8b960f0939fb7d27cacab0640571b2ec0c63b1449aa57a3ca5c9c76c53e96f"
+      },
+      "value": "0.27722497"
+    },
+    "q1.category.adjusted_pepper_mushroom.corr": {
+      "inputs": [
+        {
+          "path": "data/附件1.csv",
+          "sha256": "bfe1571253e90c68c502dd9b28cef814da4ea64aa6e0e38a1a8c7f4e740198fc"
+        },
+        {
+          "path": "data/附件2.csv",
+          "sha256": "ea24b19cc8949ffeb4a278e2bf0d6a482bb053acbea37c762d492804ca25c5f4"
+        }
+      ],
+      "kind": "value",
+      "note": "控制星期、月份、趋势后的辣椒类与食用菌日销量相关",
+      "recorded_at": "2026-11-30T05:21:17+00:00",
+      "source": {
+        "path": "code/q1_analysis.py",
+        "sha256": "eb8b960f0939fb7d27cacab0640571b2ec0c63b1449aa57a3ca5c9c76c53e96f"
+      },
+      "value": "0.73709707"
+    },
+    "q1.category.eggplant.total_net_kg": {
+      "inputs": [
+        {
+          "path": "data/附件1.csv",
+          "sha256": "bfe1571253e90c68c502dd9b28cef814da4ea64aa6e0e38a1a8c7f4e740198fc"
+        },
+        {
+          "path": "data/附件2.csv",
+          "sha256": "ea24b19cc8949ffeb4a278e2bf0d6a482bb053acbea37c762d492804ca25c5f4"
+        }
+      ],
+      "kind": "value",
+      "note": "茄类有效日期内总净销量",
+      "recorded_at": "2026-11-30T05:21:16+00:00",
+      "source": {
+        "path": "code/q1_analysis.py",
+        "sha256": "eb8b960f0939fb7d27cacab0640571b2ec0c63b1449aa57a3ca5c9c76c53e96f"
+      },
+      "unit": "千克",
+      "value": "22431.782"
+    },
+    "q1.category.flower.total_net_kg": {
+      "inputs": [
+        {
+          "path": "data/附件1.csv",
+          "sha256": "bfe1571253e90c68c502dd9b28cef814da4ea64aa6e0e38a1a8c7f4e740198fc"
+        },
+        {
+          "path": "data/附件2.csv",
+          "sha256": "ea24b19cc8949ffeb4a278e2bf0d6a482bb053acbea37c762d492804ca25c5f4"
+        }
+      ],
+      "kind": "value",
+      "note": "花菜类有效日期内总净销量",
+      "recorded_at": "2026-11-30T05:21:16+00:00",
+      "source": {
+        "path": "code/q1_analysis.py",
+        "sha256": "eb8b960f0939fb7d27cacab0640571b2ec0c63b1449aa57a3ca5c9c76c53e96f"
+      },
+      "unit": "千克",
+      "value": "41766.451"
+    },
+    "q1.category.leafy.total_net_kg": {
+      "inputs": [
+        {
+          "path": "data/附件1.csv",
+          "sha256": "bfe1571253e90c68c502dd9b28cef814da4ea64aa6e0e38a1a8c7f4e740198fc"
+        },
+        {
+          "path": "data/附件2.csv",
+          "sha256": "ea24b19cc8949ffeb4a278e2bf0d6a482bb053acbea37c762d492804ca25c5f4"
+        }
+      ],
+      "kind": "value",
+      "note": "花叶类有效日期内总净销量",
+      "recorded_at": "2026-11-30T05:21:16+00:00",
+      "source": {
+        "path": "code/q1_analysis.py",
+        "sha256": "eb8b960f0939fb7d27cacab0640571b2ec0c63b1449aa57a3ca5c9c76c53e96f"
+      },
+      "unit": "千克",
+      "value": "198520.978"
+    },
+    "q1.category.mushroom.total_net_kg": {
+      "inputs": [
+        {
+          "path": "data/附件1.csv",
+          "sha256": "bfe1571253e90c68c502dd9b28cef814da4ea64aa6e0e38a1a8c7f4e740198fc"
+        },
+        {
+          "path": "data/附件2.csv",
+          "sha256": "ea24b19cc8949ffeb4a278e2bf0d6a482bb053acbea37c762d492804ca25c5f4"
+        }
+      ],
+      "kind": "value",
+      "note": "食用菌有效日期内总净销量",
+      "recorded_at": "2026-11-30T05:21:16+00:00",
+      "source": {
+        "path": "code/q1_analysis.py",
+        "sha256": "eb8b960f0939fb7d27cacab0640571b2ec0c63b1449aa57a3ca5c9c76c53e96f"
+      },
+      "unit": "千克",
+      "value": "76086.725"
+    },
+    "q1.category.pepper.total_net_kg": {
+      "inputs": [
+        {
+          "path": "data/附件1.csv",
+          "sha256": "bfe1571253e90c68c502dd9b28cef814da4ea64aa6e0e38a1a8c7f4e740198fc"
+        },
+        {
+          "path": "data/附件2.csv",
+          "sha256": "ea24b19cc8949ffeb4a278e2bf0d6a482bb053acbea37c762d492804ca25c5f4"
+        }
+      ],
+      "kind": "value",
+      "note": "辣椒类有效日期内总净销量",
+      "recorded_at": "2026-11-30T05:21:16+00:00",
+      "source": {
+        "path": "code/q1_analysis.py",
+        "sha256": "eb8b960f0939fb7d27cacab0640571b2ec0c63b1449aa57a3ca5c9c76c53e96f"
+      },
+      "unit": "千克",
+      "value": "91588.629"
+    },
+    "q1.category.raw_leafy_mushroom.spearman": {
+      "inputs": [
+        {
+          "path": "data/附件1.csv",
+          "sha256": "bfe1571253e90c68c502dd9b28cef814da4ea64aa6e0e38a1a8c7f4e740198fc"
+        },
+        {
+          "path": "data/附件2.csv",
+          "sha256": "ea24b19cc8949ffeb4a278e2bf0d6a482bb053acbea37c762d492804ca25c5f4"
+        }
+      ],
+      "kind": "value",
+      "note": "花叶类与食用菌原始日销量Spearman相关",
+      "recorded_at": "2026-11-30T05:21:17+00:00",
+      "source": {
+        "path": "code/q1_analysis.py",
+        "sha256": "eb8b960f0939fb7d27cacab0640571b2ec0c63b1449aa57a3ca5c9c76c53e96f"
+      },
+      "value": "0.59640126"
+    },
+    "q1.category.raw_leafy_pepper.spearman": {
+      "inputs": [
+        {
+          "path": "data/附件1.csv",
+          "sha256": "bfe1571253e90c68c502dd9b28cef814da4ea64aa6e0e38a1a8c7f4e740198fc"
+        },
+        {
+          "path": "data/附件2.csv",
+          "sha256": "ea24b19cc8949ffeb4a278e2bf0d6a482bb053acbea37c762d492804ca25c5f4"
+        }
+      ],
+      "kind": "value",
+      "note": "花叶类与辣椒类原始日销量Spearman相关",
+      "recorded_at": "2026-11-30T05:21:17+00:00",
+      "source": {
+        "path": "code/q1_analysis.py",
+        "sha256": "eb8b960f0939fb7d27cacab0640571b2ec0c63b1449aa57a3ca5c9c76c53e96f"
+      },
+      "value": "0.59490632"
+    },
+    "q1.category.water_root.total_net_kg": {
+      "inputs": [
+        {
+          "path": "data/附件1.csv",
+          "sha256": "bfe1571253e90c68c502dd9b28cef814da4ea64aa6e0e38a1a8c7f4e740198fc"
+        },
+        {
+          "path": "data/附件2.csv",
+          "sha256": "ea24b19cc8949ffeb4a278e2bf0d6a482bb053acbea37c762d492804ca25c5f4"
+        }
+      ],
+      "kind": "value",
+      "note": "水生根茎类有效日期内总净销量",
+      "recorded_at": "2026-11-30T05:21:16+00:00",
+      "source": {
+        "path": "code/q1_analysis.py",
+        "sha256": "eb8b960f0939fb7d27cacab0640571b2ec0c63b1449aa57a3ca5c9c76c53e96f"
+      },
+      "unit": "千克",
+      "value": "40581.353"
+    },
+    "q1.data.active_items": {
+      "inputs": [
+        {
+          "path": "data/附件1.csv",
+          "sha256": "bfe1571253e90c68c502dd9b28cef814da4ea64aa6e0e38a1a8c7f4e740198fc"
+        },
+        {
+          "path": "data/附件2.csv",
+          "sha256": "ea24b19cc8949ffeb4a278e2bf0d6a482bb053acbea37c762d492804ca25c5f4"
+        }
+      ],
+      "kind": "value",
+      "note": "附件2中出现过净销量记录的单品数",
+      "recorded_at": "2026-11-30T05:21:16+00:00",
+      "source": {
+        "path": "code/q1_analysis.py",
+        "sha256": "eb8b960f0939fb7d27cacab0640571b2ec0c63b1449aa57a3ca5c9c76c53e96f"
+      },
+      "unit": "个",
+      "value": "246"
+    },
+    "q1.data.all_dates": {
+      "inputs": [
+        {
+          "path": "data/附件1.csv",
+          "sha256": "bfe1571253e90c68c502dd9b28cef814da4ea64aa6e0e38a1a8c7f4e740198fc"
+        },
+        {
+          "path": "data/附件2.csv",
+          "sha256": "ea24b19cc8949ffeb4a278e2bf0d6a482bb053acbea37c762d492804ca25c5f4"
+        }
+      ],
+      "kind": "value",
+      "note": "题目时间范围内的自然日数",
+      "recorded_at": "2026-11-30T05:21:15+00:00",
+      "source": {
+        "path": "code/q1_analysis.py",
+        "sha256": "eb8b960f0939fb7d27cacab0640571b2ec0c63b1449aa57a3ca5c9c76c53e96f"
+      },
+      "unit": "天",
+      "value": "1095"
+    },
+    "q1.data.catalog_items": {
+      "inputs": [
+        {
+          "path": "data/附件1.csv",
+          "sha256": "bfe1571253e90c68c502dd9b28cef814da4ea64aa6e0e38a1a8c7f4e740198fc"
+        },
+        {
+          "path": "data/附件2.csv",
+          "sha256": "ea24b19cc8949ffeb4a278e2bf0d6a482bb053acbea37c762d492804ca25c5f4"
+        }
+      ],
+      "kind": "value",
+      "note": "附件1单品数",
+      "recorded_at": "2026-11-30T05:21:15+00:00",
+      "source": {
+        "path": "code/q1_analysis.py",
+        "sha256": "eb8b960f0939fb7d27cacab0640571b2ec0c63b1449aa57a3ca5c9c76c53e96f"
+      },
+      "unit": "个",
+      "value": "251"
+    },
+    "q1.data.missing_dates": {
+      "inputs": [
+        {
+          "path": "data/附件1.csv",
+          "sha256": "bfe1571253e90c68c502dd9b28cef814da4ea64aa6e0e38a1a8c7f4e740198fc"
+        },
+        {
+          "path": "data/附件2.csv",
+          "sha256": "ea24b19cc8949ffeb4a278e2bf0d6a482bb053acbea37c762d492804ca25c5f4"
+        }
+      ],
+      "kind": "value",
+      "note": "附件2无流水的日期数",
+      "recorded_at": "2026-11-30T05:21:15+00:00",
+      "source": {
+        "path": "code/q1_analysis.py",
+        "sha256": "eb8b960f0939fb7d27cacab0640571b2ec0c63b1449aa57a3ca5c9c76c53e96f"
+      },
+      "unit": "天",
+      "value": "10"
+    },
+    "q1.data.valid_dates": {
+      "inputs": [
+        {
+          "path": "data/附件1.csv",
+          "sha256": "bfe1571253e90c68c502dd9b28cef814da4ea64aa6e0e38a1a8c7f4e740198fc"
+        },
+        {
+          "path": "data/附件2.csv",
+          "sha256": "ea24b19cc8949ffeb4a278e2bf0d6a482bb053acbea37c762d492804ca25c5f4"
+        }
+      ],
+      "kind": "value",
+      "note": "附件2存在流水的日期数；缺失日期已排除",
+      "recorded_at": "2026-11-30T05:21:15+00:00",
+      "source": {
+        "path": "code/q1_analysis.py",
+        "sha256": "eb8b960f0939fb7d27cacab0640571b2ec0c63b1449aa57a3ca5c9c76c53e96f"
+      },
+      "unit": "天",
+      "value": "1085"
+    },
+    "q1.fig_category_correlations": {
+      "artifact": {
+        "path": "figures/q1_category_correlation_heatmaps.png",
+        "sha256": "64dd194276f4e655dcb7f2c84d05c00bf1518983ece52b2cc0af7cbb70695f49"
+      },
+      "inputs": [
+        {
+          "path": "data/附件1.csv",
+          "sha256": "bfe1571253e90c68c502dd9b28cef814da4ea64aa6e0e38a1a8c7f4e740198fc"
+        },
+        {
+          "path": "data/附件2.csv",
+          "sha256": "ea24b19cc8949ffeb4a278e2bf0d6a482bb053acbea37c762d492804ca25c5f4"
+        }
+      ],
+      "kind": "file",
+      "note": "原始与季节调整后的品类相关热力图",
+      "recorded_at": "2026-11-30T05:20:35+00:00",
+      "source": {
+        "path": "code/q1_analysis.py",
+        "sha256": "eb8b960f0939fb7d27cacab0640571b2ec0c63b1449aa57a3ca5c9c76c53e96f"
+      }
+    },
+    "q1.fig_category_distributions": {
+      "artifact": {
+        "path": "figures/q1_category_distributions.png",
+        "sha256": "c0ca643aac99f67b0b157c3eb65ec2422855a9972efd9be429bf75846c45eceb"
+      },
+      "inputs": [
+        {
+          "path": "data/附件1.csv",
+          "sha256": "bfe1571253e90c68c502dd9b28cef814da4ea64aa6e0e38a1a8c7f4e740198fc"
+        },
+        {
+          "path": "data/附件2.csv",
+          "sha256": "ea24b19cc8949ffeb4a278e2bf0d6a482bb053acbea37c762d492804ca25c5f4"
+        }
+      ],
+      "kind": "file",
+      "note": "各品类日净销量箱线图",
+      "recorded_at": "2026-11-30T05:20:34+00:00",
+      "source": {
+        "path": "code/q1_analysis.py",
+        "sha256": "eb8b960f0939fb7d27cacab0640571b2ec0c63b1449aa57a3ca5c9c76c53e96f"
+      }
+    },
+    "q1.fig_item_associations": {
+      "artifact": {
+        "path": "figures/q1_top_item_adjusted_heatmap.png",
+        "sha256": "20107d20a374558e080ca6bd95863c3d34374e95924e358a0f9cde8bf71de08b"
+      },
+      "inputs": [
+        {
+          "path": "data/附件1.csv",
+          "sha256": "bfe1571253e90c68c502dd9b28cef814da4ea64aa6e0e38a1a8c7f4e740198fc"
+        },
+        {
+          "path": "data/附件2.csv",
+          "sha256": "ea24b19cc8949ffeb4a278e2bf0d6a482bb053acbea37c762d492804ca25c5f4"
+        }
+      ],
+      "kind": "file",
+      "note": "季节调整后高绝对相关单品集合热力图",
+      "recorded_at": "2026-11-30T05:20:35+00:00",
+      "source": {
+        "path": "code/q1_analysis.py",
+        "sha256": "eb8b960f0939fb7d27cacab0640571b2ec0c63b1449aa57a3ca5c9c76c53e96f"
+      }
+    },
+    "q2.category.eggplant.price_mean": {
+      "inputs": [
+        {
+          "path": "data/附件1.csv",
+          "sha256": "bfe1571253e90c68c502dd9b28cef814da4ea64aa6e0e38a1a8c7f4e740198fc"
+        },
+        {
+          "path": "data/附件2.csv",
+          "sha256": "ea24b19cc8949ffeb4a278e2bf0d6a482bb053acbea37c762d492804ca25c5f4"
+        },
+        {
+          "path": "data/附件3.csv",
+          "sha256": "6cf720b34357bfd9edced1f8252fe58ac01b1a10e512fcc241136f84c879c477"
+        },
+        {
+          "path": "data/附件4.csv",
+          "sha256": "4384be1f4f94c5fa60f5ee7210b76781c75e31dff2fc1f87f19ef01ba3831be7"
+        }
+      ],
+      "kind": "value",
+      "note": "重跑后更新的兼容证据键",
+      "recorded_at": "2026-11-30T05:50:41+00:00",
+      "source": {
+        "path": "code/q2_model.py",
+        "sha256": "f37de467761c50a1875fec2f56ffc495b5d5b9487fffaedb4bb6bf85d1badfa0"
+      },
+      "unit": "元/千克",
+      "value": "7.802927"
+    },
+    "q2.category.eggplant.restock_7d": {
+      "inputs": [
+        {
+          "path": "data/附件1.csv",
+          "sha256": "bfe1571253e90c68c502dd9b28cef814da4ea64aa6e0e38a1a8c7f4e740198fc"
+        },
+        {
+          "path": "data/附件2.csv",
+          "sha256": "ea24b19cc8949ffeb4a278e2bf0d6a482bb053acbea37c762d492804ca25c5f4"
+        },
+        {
+          "path": "data/附件3.csv",
+          "sha256": "6cf720b34357bfd9edced1f8252fe58ac01b1a10e512fcc241136f84c879c477"
+        },
+        {
+          "path": "data/附件4.csv",
+          "sha256": "4384be1f4f94c5fa60f5ee7210b76781c75e31dff2fc1f87f19ef01ba3831be7"
+        }
+      ],
+      "kind": "value",
+      "note": "重跑后更新的兼容证据键",
+      "recorded_at": "2026-11-30T05:50:41+00:00",
+      "source": {
+        "path": "code/q2_model.py",
+        "sha256": "f37de467761c50a1875fec2f56ffc495b5d5b9487fffaedb4bb6bf85d1badfa0"
+      },
+      "unit": "千克",
+      "value": "186.315500"
+    },
+    "q2.category.flower.price_mean": {
+      "inputs": [
+        {
+          "path": "data/附件1.csv",
+          "sha256": "bfe1571253e90c68c502dd9b28cef814da4ea64aa6e0e38a1a8c7f4e740198fc"
+        },
+        {
+          "path": "data/附件2.csv",
+          "sha256": "ea24b19cc8949ffeb4a278e2bf0d6a482bb053acbea37c762d492804ca25c5f4"
+        },
+        {
+          "path": "data/附件3.csv",
+          "sha256": "6cf720b34357bfd9edced1f8252fe58ac01b1a10e512fcc241136f84c879c477"
+        },
+        {
+          "path": "data/附件4.csv",
+          "sha256": "4384be1f4f94c5fa60f5ee7210b76781c75e31dff2fc1f87f19ef01ba3831be7"
+        }
+      ],
+      "kind": "value",
+      "note": "重跑后更新的兼容证据键",
+      "recorded_at": "2026-11-30T05:50:40+00:00",
+      "source": {
+        "path": "code/q2_model.py",
+        "sha256": "f37de467761c50a1875fec2f56ffc495b5d5b9487fffaedb4bb6bf85d1badfa0"
+      },
+      "unit": "元/千克",
+      "value": "13.914224"
+    },
+    "q2.category.flower.restock_7d": {
+      "inputs": [
+        {
+          "path": "data/附件1.csv",
+          "sha256": "bfe1571253e90c68c502dd9b28cef814da4ea64aa6e0e38a1a8c7f4e740198fc"
+        },
+        {
+          "path": "data/附件2.csv",
+          "sha256": "ea24b19cc8949ffeb4a278e2bf0d6a482bb053acbea37c762d492804ca25c5f4"
+        },
+        {
+          "path": "data/附件3.csv",
+          "sha256": "6cf720b34357bfd9edced1f8252fe58ac01b1a10e512fcc241136f84c879c477"
+        },
+        {
+          "path": "data/附件4.csv",
+          "sha256": "4384be1f4f94c5fa60f5ee7210b76781c75e31dff2fc1f87f19ef01ba3831be7"
+        }
+      ],
+      "kind": "value",
+      "note": "重跑后更新的兼容证据键",
+      "recorded_at": "2026-11-30T05:50:40+00:00",
+      "source": {
+        "path": "code/q2_model.py",
+        "sha256": "f37de467761c50a1875fec2f56ffc495b5d5b9487fffaedb4bb6bf85d1badfa0"
+      },
+      "unit": "千克",
+      "value": "179.545657"
+    },
+    "q2.category.leafy.price_mean": {
+      "inputs": [
+        {
+          "path": "data/附件1.csv",
+          "sha256": "bfe1571253e90c68c502dd9b28cef814da4ea64aa6e0e38a1a8c7f4e740198fc"
+        },
+        {
+          "path": "data/附件2.csv",
+          "sha256": "ea24b19cc8949ffeb4a278e2bf0d6a482bb053acbea37c762d492804ca25c5f4"
+        },
+        {
+          "path": "data/附件3.csv",
+          "sha256": "6cf720b34357bfd9edced1f8252fe58ac01b1a10e512fcc241136f84c879c477"
+        },
+        {
+          "path": "data/附件4.csv",
+          "sha256": "4384be1f4f94c5fa60f5ee7210b76781c75e31dff2fc1f87f19ef01ba3831be7"
+        }
+      ],
+      "kind": "value",
+      "note": "重跑后更新的兼容证据键",
+      "recorded_at": "2026-11-30T05:50:40+00:00",
+      "source": {
+        "path": "code/q2_model.py",
+        "sha256": "f37de467761c50a1875fec2f56ffc495b5d5b9487fffaedb4bb6bf85d1badfa0"
+      },
+      "unit": "元/千克",
+      "value": "5.156678"
+    },
+    "q2.category.leafy.restock_7d": {
+      "inputs": [
+        {
+          "path": "data/附件1.csv",
+          "sha256": "bfe1571253e90c68c502dd9b28cef814da4ea64aa6e0e38a1a8c7f4e740198fc"
+        },
+        {
+          "path": "data/附件2.csv",
+          "sha256": "ea24b19cc8949ffeb4a278e2bf0d6a482bb053acbea37c762d492804ca25c5f4"
+        },
+        {
+          "path": "data/附件3.csv",
+          "sha256": "6cf720b34357bfd9edced1f8252fe58ac01b1a10e512fcc241136f84c879c477"
+        },
+        {
+          "path": "data/附件4.csv",
+          "sha256": "4384be1f4f94c5fa60f5ee7210b76781c75e31dff2fc1f87f19ef01ba3831be7"
+        }
+      ],
+      "kind": "value",
+      "note": "重跑后更新的兼容证据键",
+      "recorded_at": "2026-11-30T05:50:40+00:00",
+      "source": {
+        "path": "code/q2_model.py",
+        "sha256": "f37de467761c50a1875fec2f56ffc495b5d5b9487fffaedb4bb6bf85d1badfa0"
+      },
+      "unit": "千克",
+      "value": "1293.111305"
+    },
+    "q2.category.mushroom.price_mean": {
+      "inputs": [
+        {
+          "path": "data/附件1.csv",
+          "sha256": "bfe1571253e90c68c502dd9b28cef814da4ea64aa6e0e38a1a8c7f4e740198fc"
+        },
+        {
+          "path": "data/附件2.csv",
+          "sha256": "ea24b19cc8949ffeb4a278e2bf0d6a482bb053acbea37c762d492804ca25c5f4"
+        },
+        {
+          "path": "data/附件3.csv",
+          "sha256": "6cf720b34357bfd9edced1f8252fe58ac01b1a10e512fcc241136f84c879c477"
+        },
+        {
+          "path": "data/附件4.csv",
+          "sha256": "4384be1f4f94c5fa60f5ee7210b76781c75e31dff2fc1f87f19ef01ba3831be7"
+        }
+      ],
+      "kind": "value",
+      "note": "重跑后更新的兼容证据键",
+      "recorded_at": "2026-11-30T05:50:41+00:00",
+      "source": {
+        "path": "code/q2_model.py",
+        "sha256": "f37de467761c50a1875fec2f56ffc495b5d5b9487fffaedb4bb6bf85d1badfa0"
+      },
+      "unit": "元/千克",
+      "value": "5.206158"
+    },
+    "q2.category.mushroom.restock_7d": {
+      "inputs": [
+        {
+          "path": "data/附件1.csv",
+          "sha256": "bfe1571253e90c68c502dd9b28cef814da4ea64aa6e0e38a1a8c7f4e740198fc"
+        },
+        {
+          "path": "data/附件2.csv",
+          "sha256": "ea24b19cc8949ffeb4a278e2bf0d6a482bb053acbea37c762d492804ca25c5f4"
+        },
+        {
+          "path": "data/附件3.csv",
+          "sha256": "6cf720b34357bfd9edced1f8252fe58ac01b1a10e512fcc241136f84c879c477"
+        },
+        {
+          "path": "data/附件4.csv",
+          "sha256": "4384be1f4f94c5fa60f5ee7210b76781c75e31dff2fc1f87f19ef01ba3831be7"
+        }
+      ],
+      "kind": "value",
+      "note": "重跑后更新的兼容证据键",
+      "recorded_at": "2026-11-30T05:50:41+00:00",
+      "source": {
+        "path": "code/q2_model.py",
+        "sha256": "f37de467761c50a1875fec2f56ffc495b5d5b9487fffaedb4bb6bf85d1badfa0"
+      },
+      "unit": "千克",
+      "value": "483.981088"
+    },
+    "q2.category.pepper.price_mean": {
+      "inputs": [
+        {
+          "path": "data/附件1.csv",
+          "sha256": "bfe1571253e90c68c502dd9b28cef814da4ea64aa6e0e38a1a8c7f4e740198fc"
+        },
+        {
+          "path": "data/附件2.csv",
+          "sha256": "ea24b19cc8949ffeb4a278e2bf0d6a482bb053acbea37c762d492804ca25c5f4"
+        },
+        {
+          "path": "data/附件3.csv",
+          "sha256": "6cf720b34357bfd9edced1f8252fe58ac01b1a10e512fcc241136f84c879c477"
+        },
+        {
+          "path": "data/附件4.csv",
+          "sha256": "4384be1f4f94c5fa60f5ee7210b76781c75e31dff2fc1f87f19ef01ba3831be7"
+        }
+      ],
+      "kind": "value",
+      "note": "重跑后更新的兼容证据键",
+      "recorded_at": "2026-11-30T05:50:41+00:00",
+      "source": {
+        "path": "code/q2_model.py",
+        "sha256": "f37de467761c50a1875fec2f56ffc495b5d5b9487fffaedb4bb6bf85d1badfa0"
+      },
+      "unit": "元/千克",
+      "value": "5.824224"
+    },
+    "q2.category.pepper.restock_7d": {
+      "inputs": [
+        {
+          "path": "data/附件1.csv",
+          "sha256": "bfe1571253e90c68c502dd9b28cef814da4ea64aa6e0e38a1a8c7f4e740198fc"
+        },
+        {
+          "path": "data/附件2.csv",
+          "sha256": "ea24b19cc8949ffeb4a278e2bf0d6a482bb053acbea37c762d492804ca25c5f4"
+        },
+        {
+          "path": "data/附件3.csv",
+          "sha256": "6cf720b34357bfd9edced1f8252fe58ac01b1a10e512fcc241136f84c879c477"
+        },
+        {
+          "path": "data/附件4.csv",
+          "sha256": "4384be1f4f94c5fa60f5ee7210b76781c75e31dff2fc1f87f19ef01ba3831be7"
+        }
+      ],
+      "kind": "value",
+      "note": "重跑后更新的兼容证据键",
+      "recorded_at": "2026-11-30T05:50:41+00:00",
+      "source": {
+        "path": "code/q2_model.py",
+        "sha256": "f37de467761c50a1875fec2f56ffc495b5d5b9487fffaedb4bb6bf85d1badfa0"
+      },
+      "unit": "千克",
+      "value": "690.981573"
+    },
+    "q2.category.water_root.price_mean": {
+      "inputs": [
+        {
+          "path": "data/附件1.csv",
+          "sha256": "bfe1571253e90c68c502dd9b28cef814da4ea64aa6e0e38a1a8c7f4e740198fc"
+        },
+        {
+          "path": "data/附件2.csv",
+          "sha256": "ea24b19cc8949ffeb4a278e2bf0d6a482bb053acbea37c762d492804ca25c5f4"
+        },
+        {
+          "path": "data/附件3.csv",
+          "sha256": "6cf720b34357bfd9edced1f8252fe58ac01b1a10e512fcc241136f84c879c477"
+        },
+        {
+          "path": "data/附件4.csv",
+          "sha256": "4384be1f4f94c5fa60f5ee7210b76781c75e31dff2fc1f87f19ef01ba3831be7"
+        }
+      ],
+      "kind": "value",
+      "note": "重跑后更新的兼容证据键",
+      "recorded_at": "2026-11-30T05:50:40+00:00",
+      "source": {
+        "path": "code/q2_model.py",
+        "sha256": "f37de467761c50a1875fec2f56ffc495b5d5b9487fffaedb4bb6bf85d1badfa0"
+      },
+      "unit": "元/千克",
+      "value": "14.899972"
+    },
+    "q2.category.water_root.restock_7d": {
+      "inputs": [
+        {
+          "path": "data/附件1.csv",
+          "sha256": "bfe1571253e90c68c502dd9b28cef814da4ea64aa6e0e38a1a8c7f4e740198fc"
+        },
+        {
+          "path": "data/附件2.csv",
+          "sha256": "ea24b19cc8949ffeb4a278e2bf0d6a482bb053acbea37c762d492804ca25c5f4"
+        },
+        {
+          "path": "data/附件3.csv",
+          "sha256": "6cf720b34357bfd9edced1f8252fe58ac01b1a10e512fcc241136f84c879c477"
+        },
+        {
+          "path": "data/附件4.csv",
+          "sha256": "4384be1f4f94c5fa60f5ee7210b76781c75e31dff2fc1f87f19ef01ba3831be7"
+        }
+      ],
+      "kind": "value",
+      "note": "重跑后更新的兼容证据键",
+      "recorded_at": "2026-11-30T05:50:40+00:00",
+      "source": {
+        "path": "code/q2_model.py",
+        "sha256": "f37de467761c50a1875fec2f56ffc495b5d5b9487fffaedb4bb6bf85d1badfa0"
+      },
+      "unit": "千克",
+      "value": "123.629416"
+    },
+    "q2.fig_restock_comparison": {
+      "artifact": {
+        "path": "figures/q2_restock_baseline_vs_optimized.png",
+        "sha256": "7580c58e040ed3350b4468b0054d4f4196a1f074168768304877ea8c7bb0e9ec"
+      },
+      "inputs": [
+        {
+          "path": "data/附件1.csv",
+          "sha256": "bfe1571253e90c68c502dd9b28cef814da4ea64aa6e0e38a1a8c7f4e740198fc"
+        },
+        {
+          "path": "data/附件2.csv",
+          "sha256": "ea24b19cc8949ffeb4a278e2bf0d6a482bb053acbea37c762d492804ca25c5f4"
+        },
+        {
+          "path": "data/附件3.csv",
+          "sha256": "6cf720b34357bfd9edced1f8252fe58ac01b1a10e512fcc241136f84c879c477"
+        },
+        {
+          "path": "data/附件4.csv",
+          "sha256": "4384be1f4f94c5fa60f5ee7210b76781c75e31dff2fc1f87f19ef01ba3831be7"
+        }
+      ],
+      "kind": "file",
+      "note": "最终方案与2B情景的7日补货量图",
+      "recorded_at": "2026-11-30T05:47:53+00:00",
+      "source": {
+        "path": "code/q2_model.py",
+        "sha256": "f37de467761c50a1875fec2f56ffc495b5d5b9487fffaedb4bb6bf85d1badfa0"
+      }
+    },
+    "q2.fig_validation": {
+      "artifact": {
+        "path": "figures/q2_validation_comparison.png",
+        "sha256": "69b3486180bd91b5a91cdadcb976b13031383689adc3bd375029dddb49e87621"
+      },
+      "inputs": [
+        {
+          "path": "data/附件1.csv",
+          "sha256": "bfe1571253e90c68c502dd9b28cef814da4ea64aa6e0e38a1a8c7f4e740198fc"
+        },
+        {
+          "path": "data/附件2.csv",
+          "sha256": "ea24b19cc8949ffeb4a278e2bf0d6a482bb053acbea37c762d492804ca25c5f4"
+        },
+        {
+          "path": "data/附件3.csv",
+          "sha256": "6cf720b34357bfd9edced1f8252fe58ac01b1a10e512fcc241136f84c879c477"
+        },
+        {
+          "path": "data/附件4.csv",
+          "sha256": "4384be1f4f94c5fa60f5ee7210b76781c75e31dff2fc1f87f19ef01ba3831be7"
+        }
+      ],
+      "kind": "file",
+      "note": "重跑后的2A与2B留出验证图",
+      "recorded_at": "2026-11-30T05:47:53+00:00",
+      "source": {
+        "path": "code/q2_model.py",
+        "sha256": "f37de467761c50a1875fec2f56ffc495b5d5b9487fffaedb4bb6bf85d1badfa0"
+      }
+    },
+    "q2.final.eggplant.cost": {
+      "inputs": [
+        {
+          "path": "data/附件1.csv",
+          "sha256": "bfe1571253e90c68c502dd9b28cef814da4ea64aa6e0e38a1a8c7f4e740198fc"
+        },
+        {
+          "path": "data/附件2.csv",
+          "sha256": "ea24b19cc8949ffeb4a278e2bf0d6a482bb053acbea37c762d492804ca25c5f4"
+        },
+        {
+          "path": "data/附件3.csv",
+          "sha256": "6cf720b34357bfd9edced1f8252fe58ac01b1a10e512fcc241136f84c879c477"
+        },
+        {
+          "path": "data/附件4.csv",
+          "sha256": "4384be1f4f94c5fa60f5ee7210b76781c75e31dff2fc1f87f19ef01ba3831be7"
+        }
+      ],
+      "kind": "value",
+      "note": "茄类近期销量加权批发价",
+      "recorded_at": "2026-11-30T05:47:50+00:00",
+      "source": {
+        "path": "code/q2_model.py",
+        "sha256": "f37de467761c50a1875fec2f56ffc495b5d5b9487fffaedb4bb6bf85d1badfa0"
+      },
+      "unit": "元/千克",
+      "value": "4.884350"
+    },
+    "q2.final.eggplant.markup": {
+      "inputs": [
+        {
+          "path": "data/附件1.csv",
+          "sha256": "bfe1571253e90c68c502dd9b28cef814da4ea64aa6e0e38a1a8c7f4e740198fc"
+        },
+        {
+          "path": "data/附件2.csv",
+          "sha256": "ea24b19cc8949ffeb4a278e2bf0d6a482bb053acbea37c762d492804ca25c5f4"
+        },
+        {
+          "path": "data/附件3.csv",
+          "sha256": "6cf720b34357bfd9edced1f8252fe58ac01b1a10e512fcc241136f84c879c477"
+        },
+        {
+          "path": "data/附件4.csv",
+          "sha256": "4384be1f4f94c5fa60f5ee7210b76781c75e31dff2fc1f87f19ef01ba3831be7"
+        }
+      ],
+      "kind": "value",
+      "note": "茄类近28天实际加成率",
+      "recorded_at": "2026-11-30T05:47:50+00:00",
+      "source": {
+        "path": "code/q2_model.py",
+        "sha256": "f37de467761c50a1875fec2f56ffc495b5d5b9487fffaedb4bb6bf85d1badfa0"
+      },
+      "value": "0.597536"
+    },
+    "q2.final.eggplant.price": {
+      "inputs": [
+        {
+          "path": "data/附件1.csv",
+          "sha256": "bfe1571253e90c68c502dd9b28cef814da4ea64aa6e0e38a1a8c7f4e740198fc"
+        },
+        {
+          "path": "data/附件2.csv",
+          "sha256": "ea24b19cc8949ffeb4a278e2bf0d6a482bb053acbea37c762d492804ca25c5f4"
+        },
+        {
+          "path": "data/附件3.csv",
+          "sha256": "6cf720b34357bfd9edced1f8252fe58ac01b1a10e512fcc241136f84c879c477"
+        },
+        {
+          "path": "data/附件4.csv",
+          "sha256": "4384be1f4f94c5fa60f5ee7210b76781c75e31dff2fc1f87f19ef01ba3831be7"
+        }
+      ],
+      "kind": "value",
+      "note": "茄类最终成本加成价格",
+      "recorded_at": "2026-11-30T05:47:50+00:00",
+      "source": {
+        "path": "code/q2_model.py",
+        "sha256": "f37de467761c50a1875fec2f56ffc495b5d5b9487fffaedb4bb6bf85d1badfa0"
+      },
+      "unit": "元/千克",
+      "value": "7.802927"
+    },
+    "q2.final.eggplant.profit_7d": {
+      "inputs": [
+        {
+          "path": "data/附件1.csv",
+          "sha256": "bfe1571253e90c68c502dd9b28cef814da4ea64aa6e0e38a1a8c7f4e740198fc"
+        },
+        {
+          "path": "data/附件2.csv",
+          "sha256": "ea24b19cc8949ffeb4a278e2bf0d6a482bb053acbea37c762d492804ca25c5f4"
+        },
+        {
+          "path": "data/附件3.csv",
+          "sha256": "6cf720b34357bfd9edced1f8252fe58ac01b1a10e512fcc241136f84c879c477"
+        },
+        {
+          "path": "data/附件4.csv",
+          "sha256": "4384be1f4f94c5fa60f5ee7210b76781c75e31dff2fc1f87f19ef01ba3831be7"
+        }
+      ],
+      "kind": "value",
+      "note": "茄类最终方案7日预测收益",
+      "recorded_at": "2026-11-30T05:47:51+00:00",
+      "source": {
+        "path": "code/q2_model.py",
+        "sha256": "f37de467761c50a1875fec2f56ffc495b5d5b9487fffaedb4bb6bf85d1badfa0"
+      },
+      "unit": "元",
+      "value": "446.661893"
+    },
+    "q2.final.eggplant.restock_7d": {
+      "inputs": [
+        {
+          "path": "data/附件1.csv",
+          "sha256": "bfe1571253e90c68c502dd9b28cef814da4ea64aa6e0e38a1a8c7f4e740198fc"
+        },
+        {
+          "path": "data/附件2.csv",
+          "sha256": "ea24b19cc8949ffeb4a278e2bf0d6a482bb053acbea37c762d492804ca25c5f4"
+        },
+        {
+          "path": "data/附件3.csv",
+          "sha256": "6cf720b34357bfd9edced1f8252fe58ac01b1a10e512fcc241136f84c879c477"
+        },
+        {
+          "path": "data/附件4.csv",
+          "sha256": "4384be1f4f94c5fa60f5ee7210b76781c75e31dff2fc1f87f19ef01ba3831be7"
+        }
+      ],
+      "kind": "value",
+      "note": "茄类最终方案7日补货量",
+      "recorded_at": "2026-11-30T05:47:50+00:00",
+      "source": {
+        "path": "code/q2_model.py",
+        "sha256": "f37de467761c50a1875fec2f56ffc495b5d5b9487fffaedb4bb6bf85d1badfa0"
+      },
+      "unit": "千克",
+      "value": "186.315500"
+    },
+    "q2.final.flower.cost": {
+      "inputs": [
+        {
+          "path": "data/附件1.csv",
+          "sha256": "bfe1571253e90c68c502dd9b28cef814da4ea64aa6e0e38a1a8c7f4e740198fc"
+        },
+        {
+          "path": "data/附件2.csv",
+          "sha256": "ea24b19cc8949ffeb4a278e2bf0d6a482bb053acbea37c762d492804ca25c5f4"
+        },
+        {
+          "path": "data/附件3.csv",
+          "sha256": "6cf720b34357bfd9edced1f8252fe58ac01b1a10e512fcc241136f84c879c477"
+        },
+        {
+          "path": "data/附件4.csv",
+          "sha256": "4384be1f4f94c5fa60f5ee7210b76781c75e31dff2fc1f87f19ef01ba3831be7"
+        }
+      ],
+      "kind": "value",
+      "note": "花菜类近期销量加权批发价",
+      "recorded_at": "2026-11-30T05:47:49+00:00",
+      "source": {
+        "path": "code/q2_model.py",
+        "sha256": "f37de467761c50a1875fec2f56ffc495b5d5b9487fffaedb4bb6bf85d1badfa0"
+      },
+      "unit": "元/千克",
+      "value": "9.400738"
+    },
+    "q2.final.flower.markup": {
+      "inputs": [
+        {
+          "path": "data/附件1.csv",
+          "sha256": "bfe1571253e90c68c502dd9b28cef814da4ea64aa6e0e38a1a8c7f4e740198fc"
+        },
+        {
+          "path": "data/附件2.csv",
+          "sha256": "ea24b19cc8949ffeb4a278e2bf0d6a482bb053acbea37c762d492804ca25c5f4"
+        },
+        {
+          "path": "data/附件3.csv",
+          "sha256": "6cf720b34357bfd9edced1f8252fe58ac01b1a10e512fcc241136f84c879c477"
+        },
+        {
+          "path": "data/附件4.csv",
+          "sha256": "4384be1f4f94c5fa60f5ee7210b76781c75e31dff2fc1f87f19ef01ba3831be7"
+        }
+      ],
+      "kind": "value",
+      "note": "花菜类近28天实际加成率",
+      "recorded_at": "2026-11-30T05:47:49+00:00",
+      "source": {
+        "path": "code/q2_model.py",
+        "sha256": "f37de467761c50a1875fec2f56ffc495b5d5b9487fffaedb4bb6bf85d1badfa0"
+      },
+      "value": "0.480120"
+    },
+    "q2.final.flower.price": {
+      "inputs": [
+        {
+          "path": "data/附件1.csv",
+          "sha256": "bfe1571253e90c68c502dd9b28cef814da4ea64aa6e0e38a1a8c7f4e740198fc"
+        },
+        {
+          "path": "data/附件2.csv",
+          "sha256": "ea24b19cc8949ffeb4a278e2bf0d6a482bb053acbea37c762d492804ca25c5f4"
+        },
+        {
+          "path": "data/附件3.csv",
+          "sha256": "6cf720b34357bfd9edced1f8252fe58ac01b1a10e512fcc241136f84c879c477"
+        },
+        {
+          "path": "data/附件4.csv",
+          "sha256": "4384be1f4f94c5fa60f5ee7210b76781c75e31dff2fc1f87f19ef01ba3831be7"
+        }
+      ],
+      "kind": "value",
+      "note": "花菜类最终成本加成价格",
+      "recorded_at": "2026-11-30T05:47:50+00:00",
+      "source": {
+        "path": "code/q2_model.py",
+        "sha256": "f37de467761c50a1875fec2f56ffc495b5d5b9487fffaedb4bb6bf85d1badfa0"
+      },
+      "unit": "元/千克",
+      "value": "13.914224"
+    },
+    "q2.final.flower.profit_7d": {
+      "inputs": [
+        {
+          "path": "data/附件1.csv",
+          "sha256": "bfe1571253e90c68c502dd9b28cef814da4ea64aa6e0e38a1a8c7f4e740198fc"
+        },
+        {
+          "path": "data/附件2.csv",
+          "sha256": "ea24b19cc8949ffeb4a278e2bf0d6a482bb053acbea37c762d492804ca25c5f4"
+        },
+        {
+          "path": "data/附件3.csv",
+          "sha256": "6cf720b34357bfd9edced1f8252fe58ac01b1a10e512fcc241136f84c879c477"
+        },
+        {
+          "path": "data/附件4.csv",
+          "sha256": "4384be1f4f94c5fa60f5ee7210b76781c75e31dff2fc1f87f19ef01ba3831be7"
+        }
+      ],
+      "kind": "value",
+      "note": "花菜类最终方案7日预测收益",
+      "recorded_at": "2026-11-30T05:47:50+00:00",
+      "source": {
+        "path": "code/q2_model.py",
+        "sha256": "f37de467761c50a1875fec2f56ffc495b5d5b9487fffaedb4bb6bf85d1badfa0"
+      },
+      "unit": "元",
+      "value": "422.899946"
+    },
+    "q2.final.flower.restock_7d": {
+      "inputs": [
+        {
+          "path": "data/附件1.csv",
+          "sha256": "bfe1571253e90c68c502dd9b28cef814da4ea64aa6e0e38a1a8c7f4e740198fc"
+        },
+        {
+          "path": "data/附件2.csv",
+          "sha256": "ea24b19cc8949ffeb4a278e2bf0d6a482bb053acbea37c762d492804ca25c5f4"
+        },
+        {
+          "path": "data/附件3.csv",
+          "sha256": "6cf720b34357bfd9edced1f8252fe58ac01b1a10e512fcc241136f84c879c477"
+        },
+        {
+          "path": "data/附件4.csv",
+          "sha256": "4384be1f4f94c5fa60f5ee7210b76781c75e31dff2fc1f87f19ef01ba3831be7"
+        }
+      ],
+      "kind": "value",
+      "note": "花菜类最终方案7日补货量",
+      "recorded_at": "2026-11-30T05:47:49+00:00",
+      "source": {
+        "path": "code/q2_model.py",
+        "sha256": "f37de467761c50a1875fec2f56ffc495b5d5b9487fffaedb4bb6bf85d1badfa0"
+      },
+      "unit": "千克",
+      "value": "179.545657"
+    },
+    "q2.final.leafy.cost": {
+      "inputs": [
+        {
+          "path": "data/附件1.csv",
+          "sha256": "bfe1571253e90c68c502dd9b28cef814da4ea64aa6e0e38a1a8c7f4e740198fc"
+        },
+        {
+          "path": "data/附件2.csv",
+          "sha256": "ea24b19cc8949ffeb4a278e2bf0d6a482bb053acbea37c762d492804ca25c5f4"
+        },
+        {
+          "path": "data/附件3.csv",
+          "sha256": "6cf720b34357bfd9edced1f8252fe58ac01b1a10e512fcc241136f84c879c477"
+        },
+        {
+          "path": "data/附件4.csv",
+          "sha256": "4384be1f4f94c5fa60f5ee7210b76781c75e31dff2fc1f87f19ef01ba3831be7"
+        }
+      ],
+      "kind": "value",
+      "note": "花叶类近期销量加权批发价",
+      "recorded_at": "2026-11-30T05:47:49+00:00",
+      "source": {
+        "path": "code/q2_model.py",
+        "sha256": "f37de467761c50a1875fec2f56ffc495b5d5b9487fffaedb4bb6bf85d1badfa0"
+      },
+      "unit": "元/千克",
+      "value": "3.437343"
+    },
+    "q2.final.leafy.markup": {
+      "inputs": [
+        {
+          "path": "data/附件1.csv",
+          "sha256": "bfe1571253e90c68c502dd9b28cef814da4ea64aa6e0e38a1a8c7f4e740198fc"
+        },
+        {
+          "path": "data/附件2.csv",
+          "sha256": "ea24b19cc8949ffeb4a278e2bf0d6a482bb053acbea37c762d492804ca25c5f4"
+        },
+        {
+          "path": "data/附件3.csv",
+          "sha256": "6cf720b34357bfd9edced1f8252fe58ac01b1a10e512fcc241136f84c879c477"
+        },
+        {
+          "path": "data/附件4.csv",
+          "sha256": "4384be1f4f94c5fa60f5ee7210b76781c75e31dff2fc1f87f19ef01ba3831be7"
+        }
+      ],
+      "kind": "value",
+      "note": "花叶类近28天实际加成率",
+      "recorded_at": "2026-11-30T05:47:49+00:00",
+      "source": {
+        "path": "code/q2_model.py",
+        "sha256": "f37de467761c50a1875fec2f56ffc495b5d5b9487fffaedb4bb6bf85d1badfa0"
+      },
+      "value": "0.500193"
+    },
+    "q2.final.leafy.price": {
+      "inputs": [
+        {
+          "path": "data/附件1.csv",
+          "sha256": "bfe1571253e90c68c502dd9b28cef814da4ea64aa6e0e38a1a8c7f4e740198fc"
+        },
+        {
+          "path": "data/附件2.csv",
+          "sha256": "ea24b19cc8949ffeb4a278e2bf0d6a482bb053acbea37c762d492804ca25c5f4"
+        },
+        {
+          "path": "data/附件3.csv",
+          "sha256": "6cf720b34357bfd9edced1f8252fe58ac01b1a10e512fcc241136f84c879c477"
+        },
+        {
+          "path": "data/附件4.csv",
+          "sha256": "4384be1f4f94c5fa60f5ee7210b76781c75e31dff2fc1f87f19ef01ba3831be7"
+        }
+      ],
+      "kind": "value",
+      "note": "花叶类最终成本加成价格",
+      "recorded_at": "2026-11-30T05:47:49+00:00",
+      "source": {
+        "path": "code/q2_model.py",
+        "sha256": "f37de467761c50a1875fec2f56ffc495b5d5b9487fffaedb4bb6bf85d1badfa0"
+      },
+      "unit": "元/千克",
+      "value": "5.156678"
+    },
+    "q2.final.leafy.profit_7d": {
+      "inputs": [
+        {
+          "path": "data/附件1.csv",
+          "sha256": "bfe1571253e90c68c502dd9b28cef814da4ea64aa6e0e38a1a8c7f4e740198fc"
+        },
+        {
+          "path": "data/附件2.csv",
+          "sha256": "ea24b19cc8949ffeb4a278e2bf0d6a482bb053acbea37c762d492804ca25c5f4"
+        },
+        {
+          "path": "data/附件3.csv",
+          "sha256": "6cf720b34357bfd9edced1f8252fe58ac01b1a10e512fcc241136f84c879c477"
+        },
+        {
+          "path": "data/附件4.csv",
+          "sha256": "4384be1f4f94c5fa60f5ee7210b76781c75e31dff2fc1f87f19ef01ba3831be7"
+        }
+      ],
+      "kind": "value",
+      "note": "花叶类最终方案7日预测收益",
+      "recorded_at": "2026-11-30T05:47:49+00:00",
+      "source": {
+        "path": "code/q2_model.py",
+        "sha256": "f37de467761c50a1875fec2f56ffc495b5d5b9487fffaedb4bb6bf85d1badfa0"
+      },
+      "unit": "元",
+      "value": "1367.766381"
+    },
+    "q2.final.leafy.restock_7d": {
+      "inputs": [
+        {
+          "path": "data/附件1.csv",
+          "sha256": "bfe1571253e90c68c502dd9b28cef814da4ea64aa6e0e38a1a8c7f4e740198fc"
+        },
+        {
+          "path": "data/附件2.csv",
+          "sha256": "ea24b19cc8949ffeb4a278e2bf0d6a482bb053acbea37c762d492804ca25c5f4"
+        },
+        {
+          "path": "data/附件3.csv",
+          "sha256": "6cf720b34357bfd9edced1f8252fe58ac01b1a10e512fcc241136f84c879c477"
+        },
+        {
+          "path": "data/附件4.csv",
+          "sha256": "4384be1f4f94c5fa60f5ee7210b76781c75e31dff2fc1f87f19ef01ba3831be7"
+        }
+      ],
+      "kind": "value",
+      "note": "花叶类最终方案7日补货量",
+      "recorded_at": "2026-11-30T05:47:48+00:00",
+      "source": {
+        "path": "code/q2_model.py",
+        "sha256": "f37de467761c50a1875fec2f56ffc495b5d5b9487fffaedb4bb6bf85d1badfa0"
+      },
+      "unit": "千克",
+      "value": "1293.111305"
+    },
+    "q2.final.mushroom.cost": {
+      "inputs": [
+        {
+          "path": "data/附件1.csv",
+          "sha256": "bfe1571253e90c68c502dd9b28cef814da4ea64aa6e0e38a1a8c7f4e740198fc"
+        },
+        {
+          "path": "data/附件2.csv",
+          "sha256": "ea24b19cc8949ffeb4a278e2bf0d6a482bb053acbea37c762d492804ca25c5f4"
+        },
+        {
+          "path": "data/附件3.csv",
+          "sha256": "6cf720b34357bfd9edced1f8252fe58ac01b1a10e512fcc241136f84c879c477"
+        },
+        {
+          "path": "data/附件4.csv",
+          "sha256": "4384be1f4f94c5fa60f5ee7210b76781c75e31dff2fc1f87f19ef01ba3831be7"
+        }
+      ],
+      "kind": "value",
+      "note": "食用菌近期销量加权批发价",
+      "recorded_at": "2026-11-30T05:47:52+00:00",
+      "source": {
+        "path": "code/q2_model.py",
+        "sha256": "f37de467761c50a1875fec2f56ffc495b5d5b9487fffaedb4bb6bf85d1badfa0"
+      },
+      "unit": "元/千克",
+      "value": "3.473842"
+    },
+    "q2.final.mushroom.markup": {
+      "inputs": [
+        {
+          "path": "data/附件1.csv",
+          "sha256": "bfe1571253e90c68c502dd9b28cef814da4ea64aa6e0e38a1a8c7f4e740198fc"
+        },
+        {
+          "path": "data/附件2.csv",
+          "sha256": "ea24b19cc8949ffeb4a278e2bf0d6a482bb053acbea37c762d492804ca25c5f4"
+        },
+        {
+          "path": "data/附件3.csv",
+          "sha256": "6cf720b34357bfd9edced1f8252fe58ac01b1a10e512fcc241136f84c879c477"
+        },
+        {
+          "path": "data/附件4.csv",
+          "sha256": "4384be1f4f94c5fa60f5ee7210b76781c75e31dff2fc1f87f19ef01ba3831be7"
+        }
+      ],
+      "kind": "value",
+      "note": "食用菌近28天实际加成率",
+      "recorded_at": "2026-11-30T05:47:52+00:00",
+      "source": {
+        "path": "code/q2_model.py",
+        "sha256": "f37de467761c50a1875fec2f56ffc495b5d5b9487fffaedb4bb6bf85d1badfa0"
+      },
+      "value": "0.498675"
+    },
+    "q2.final.mushroom.price": {
+      "inputs": [
+        {
+          "path": "data/附件1.csv",
+          "sha256": "bfe1571253e90c68c502dd9b28cef814da4ea64aa6e0e38a1a8c7f4e740198fc"
+        },
+        {
+          "path": "data/附件2.csv",
+          "sha256": "ea24b19cc8949ffeb4a278e2bf0d6a482bb053acbea37c762d492804ca25c5f4"
+        },
+        {
+          "path": "data/附件3.csv",
+          "sha256": "6cf720b34357bfd9edced1f8252fe58ac01b1a10e512fcc241136f84c879c477"
+        },
+        {
+          "path": "data/附件4.csv",
+          "sha256": "4384be1f4f94c5fa60f5ee7210b76781c75e31dff2fc1f87f19ef01ba3831be7"
+        }
+      ],
+      "kind": "value",
+      "note": "食用菌最终成本加成价格",
+      "recorded_at": "2026-11-30T05:47:52+00:00",
+      "source": {
+        "path": "code/q2_model.py",
+        "sha256": "f37de467761c50a1875fec2f56ffc495b5d5b9487fffaedb4bb6bf85d1badfa0"
+      },
+      "unit": "元/千克",
+      "value": "5.206158"
+    },
+    "q2.final.mushroom.profit_7d": {
+      "inputs": [
+        {
+          "path": "data/附件1.csv",
+          "sha256": "bfe1571253e90c68c502dd9b28cef814da4ea64aa6e0e38a1a8c7f4e740198fc"
+        },
+        {
+          "path": "data/附件2.csv",
+          "sha256": "ea24b19cc8949ffeb4a278e2bf0d6a482bb053acbea37c762d492804ca25c5f4"
+        },
+        {
+          "path": "data/附件3.csv",
+          "sha256": "6cf720b34357bfd9edced1f8252fe58ac01b1a10e512fcc241136f84c879c477"
+        },
+        {
+          "path": "data/附件4.csv",
+          "sha256": "4384be1f4f94c5fa60f5ee7210b76781c75e31dff2fc1f87f19ef01ba3831be7"
+        }
+      ],
+      "kind": "value",
+      "note": "食用菌最终方案7日预测收益",
+      "recorded_at": "2026-11-30T05:47:53+00:00",
+      "source": {
+        "path": "code/q2_model.py",
+        "sha256": "f37de467761c50a1875fec2f56ffc495b5d5b9487fffaedb4bb6bf85d1badfa0"
+      },
+      "unit": "元",
+      "value": "600.298502"
+    },
+    "q2.final.mushroom.restock_7d": {
+      "inputs": [
+        {
+          "path": "data/附件1.csv",
+          "sha256": "bfe1571253e90c68c502dd9b28cef814da4ea64aa6e0e38a1a8c7f4e740198fc"
+        },
+        {
+          "path": "data/附件2.csv",
+          "sha256": "ea24b19cc8949ffeb4a278e2bf0d6a482bb053acbea37c762d492804ca25c5f4"
+        },
+        {
+          "path": "data/附件3.csv",
+          "sha256": "6cf720b34357bfd9edced1f8252fe58ac01b1a10e512fcc241136f84c879c477"
+        },
+        {
+          "path": "data/附件4.csv",
+          "sha256": "4384be1f4f94c5fa60f5ee7210b76781c75e31dff2fc1f87f19ef01ba3831be7"
+        }
+      ],
+      "kind": "value",
+      "note": "食用菌最终方案7日补货量",
+      "recorded_at": "2026-11-30T05:47:52+00:00",
+      "source": {
+        "path": "code/q2_model.py",
+        "sha256": "f37de467761c50a1875fec2f56ffc495b5d5b9487fffaedb4bb6bf85d1badfa0"
+      },
+      "unit": "千克",
+      "value": "483.981088"
+    },
+    "q2.final.pepper.cost": {
+      "inputs": [
+        {
+          "path": "data/附件1.csv",
+          "sha256": "bfe1571253e90c68c502dd9b28cef814da4ea64aa6e0e38a1a8c7f4e740198fc"
+        },
+        {
+          "path": "data/附件2.csv",
+          "sha256": "ea24b19cc8949ffeb4a278e2bf0d6a482bb053acbea37c762d492804ca25c5f4"
+        },
+        {
+          "path": "data/附件3.csv",
+          "sha256": "6cf720b34357bfd9edced1f8252fe58ac01b1a10e512fcc241136f84c879c477"
+        },
+        {
+          "path": "data/附件4.csv",
+          "sha256": "4384be1f4f94c5fa60f5ee7210b76781c75e31dff2fc1f87f19ef01ba3831be7"
+        }
+      ],
+      "kind": "value",
+      "note": "辣椒类近期销量加权批发价",
+      "recorded_at": "2026-11-30T05:47:51+00:00",
+      "source": {
+        "path": "code/q2_model.py",
+        "sha256": "f37de467761c50a1875fec2f56ffc495b5d5b9487fffaedb4bb6bf85d1badfa0"
+      },
+      "unit": "元/千克",
+      "value": "3.481944"
+    },
+    "q2.final.pepper.markup": {
+      "inputs": [
+        {
+          "path": "data/附件1.csv",
+          "sha256": "bfe1571253e90c68c502dd9b28cef814da4ea64aa6e0e38a1a8c7f4e740198fc"
+        },
+        {
+          "path": "data/附件2.csv",
+          "sha256": "ea24b19cc8949ffeb4a278e2bf0d6a482bb053acbea37c762d492804ca25c5f4"
+        },
+        {
+          "path": "data/附件3.csv",
+          "sha256": "6cf720b34357bfd9edced1f8252fe58ac01b1a10e512fcc241136f84c879c477"
+        },
+        {
+          "path": "data/附件4.csv",
+          "sha256": "4384be1f4f94c5fa60f5ee7210b76781c75e31dff2fc1f87f19ef01ba3831be7"
+        }
+      ],
+      "kind": "value",
+      "note": "辣椒类近28天实际加成率",
+      "recorded_at": "2026-11-30T05:47:51+00:00",
+      "source": {
+        "path": "code/q2_model.py",
+        "sha256": "f37de467761c50a1875fec2f56ffc495b5d5b9487fffaedb4bb6bf85d1badfa0"
+      },
+      "value": "0.672693"
+    },
+    "q2.final.pepper.price": {
+      "inputs": [
+        {
+          "path": "data/附件1.csv",
+          "sha256": "bfe1571253e90c68c502dd9b28cef814da4ea64aa6e0e38a1a8c7f4e740198fc"
+        },
+        {
+          "path": "data/附件2.csv",
+          "sha256": "ea24b19cc8949ffeb4a278e2bf0d6a482bb053acbea37c762d492804ca25c5f4"
+        },
+        {
+          "path": "data/附件3.csv",
+          "sha256": "6cf720b34357bfd9edced1f8252fe58ac01b1a10e512fcc241136f84c879c477"
+        },
+        {
+          "path": "data/附件4.csv",
+          "sha256": "4384be1f4f94c5fa60f5ee7210b76781c75e31dff2fc1f87f19ef01ba3831be7"
+        }
+      ],
+      "kind": "value",
+      "note": "辣椒类最终成本加成价格",
+      "recorded_at": "2026-11-30T05:47:51+00:00",
+      "source": {
+        "path": "code/q2_model.py",
+        "sha256": "f37de467761c50a1875fec2f56ffc495b5d5b9487fffaedb4bb6bf85d1badfa0"
+      },
+      "unit": "元/千克",
+      "value": "5.824224"
+    },
+    "q2.final.pepper.profit_7d": {
+      "inputs": [
+        {
+          "path": "data/附件1.csv",
+          "sha256": "bfe1571253e90c68c502dd9b28cef814da4ea64aa6e0e38a1a8c7f4e740198fc"
+        },
+        {
+          "path": "data/附件2.csv",
+          "sha256": "ea24b19cc8949ffeb4a278e2bf0d6a482bb053acbea37c762d492804ca25c5f4"
+        },
+        {
+          "path": "data/附件3.csv",
+          "sha256": "6cf720b34357bfd9edced1f8252fe58ac01b1a10e512fcc241136f84c879c477"
+        },
+        {
+          "path": "data/附件4.csv",
+          "sha256": "4384be1f4f94c5fa60f5ee7210b76781c75e31dff2fc1f87f19ef01ba3831be7"
+        }
+      ],
+      "kind": "value",
+      "note": "辣椒类最终方案7日预测收益",
+      "recorded_at": "2026-11-30T05:47:52+00:00",
+      "source": {
+        "path": "code/q2_model.py",
+        "sha256": "f37de467761c50a1875fec2f56ffc495b5d5b9487fffaedb4bb6bf85d1badfa0"
+      },
+      "unit": "元",
+      "value": "1246.615353"
+    },
+    "q2.final.pepper.restock_7d": {
+      "inputs": [
+        {
+          "path": "data/附件1.csv",
+          "sha256": "bfe1571253e90c68c502dd9b28cef814da4ea64aa6e0e38a1a8c7f4e740198fc"
+        },
+        {
+          "path": "data/附件2.csv",
+          "sha256": "ea24b19cc8949ffeb4a278e2bf0d6a482bb053acbea37c762d492804ca25c5f4"
+        },
+        {
+          "path": "data/附件3.csv",
+          "sha256": "6cf720b34357bfd9edced1f8252fe58ac01b1a10e512fcc241136f84c879c477"
+        },
+        {
+          "path": "data/附件4.csv",
+          "sha256": "4384be1f4f94c5fa60f5ee7210b76781c75e31dff2fc1f87f19ef01ba3831be7"
+        }
+      ],
+      "kind": "value",
+      "note": "辣椒类最终方案7日补货量",
+      "recorded_at": "2026-11-30T05:47:51+00:00",
+      "source": {
+        "path": "code/q2_model.py",
+        "sha256": "f37de467761c50a1875fec2f56ffc495b5d5b9487fffaedb4bb6bf85d1badfa0"
+      },
+      "unit": "千克",
+      "value": "690.981573"
+    },
+    "q2.final.total_profit": {
+      "inputs": [
+        {
+          "path": "data/附件1.csv",
+          "sha256": "bfe1571253e90c68c502dd9b28cef814da4ea64aa6e0e38a1a8c7f4e740198fc"
+        },
+        {
+          "path": "data/附件2.csv",
+          "sha256": "ea24b19cc8949ffeb4a278e2bf0d6a482bb053acbea37c762d492804ca25c5f4"
+        },
+        {
+          "path": "data/附件3.csv",
+          "sha256": "6cf720b34357bfd9edced1f8252fe58ac01b1a10e512fcc241136f84c879c477"
+        },
+        {
+          "path": "data/附件4.csv",
+          "sha256": "4384be1f4f94c5fa60f5ee7210b76781c75e31dff2fc1f87f19ef01ba3831be7"
+        }
+      ],
+      "kind": "value",
+      "note": "最终方案：2A需求预测加成本加成定价的7日预测收益",
+      "recorded_at": "2026-11-30T05:47:47+00:00",
+      "source": {
+        "path": "code/q2_model.py",
+        "sha256": "f37de467761c50a1875fec2f56ffc495b5d5b9487fffaedb4bb6bf85d1badfa0"
+      },
+      "unit": "元",
+      "value": "4310.767750"
+    },
+    "q2.final.total_restock": {
+      "inputs": [
+        {
+          "path": "data/附件1.csv",
+          "sha256": "bfe1571253e90c68c502dd9b28cef814da4ea64aa6e0e38a1a8c7f4e740198fc"
+        },
+        {
+          "path": "data/附件2.csv",
+          "sha256": "ea24b19cc8949ffeb4a278e2bf0d6a482bb053acbea37c762d492804ca25c5f4"
+        },
+        {
+          "path": "data/附件3.csv",
+          "sha256": "6cf720b34357bfd9edced1f8252fe58ac01b1a10e512fcc241136f84c879c477"
+        },
+        {
+          "path": "data/附件4.csv",
+          "sha256": "4384be1f4f94c5fa60f5ee7210b76781c75e31dff2fc1f87f19ef01ba3831be7"
+        }
+      ],
+      "kind": "value",
+      "note": "最终方案7日补货量合计",
+      "recorded_at": "2026-11-30T05:47:47+00:00",
+      "source": {
+        "path": "code/q2_model.py",
+        "sha256": "f37de467761c50a1875fec2f56ffc495b5d5b9487fffaedb4bb6bf85d1badfa0"
+      },
+      "unit": "千克",
+      "value": "2957.564539"
+    },
+    "q2.final.water_root.cost": {
+      "inputs": [
+        {
+          "path": "data/附件1.csv",
+          "sha256": "bfe1571253e90c68c502dd9b28cef814da4ea64aa6e0e38a1a8c7f4e740198fc"
+        },
+        {
+          "path": "data/附件2.csv",
+          "sha256": "ea24b19cc8949ffeb4a278e2bf0d6a482bb053acbea37c762d492804ca25c5f4"
+        },
+        {
+          "path": "data/附件3.csv",
+          "sha256": "6cf720b34357bfd9edced1f8252fe58ac01b1a10e512fcc241136f84c879c477"
+        },
+        {
+          "path": "data/附件4.csv",
+          "sha256": "4384be1f4f94c5fa60f5ee7210b76781c75e31dff2fc1f87f19ef01ba3831be7"
+        }
+      ],
+      "kind": "value",
+      "note": "水生根茎类近期销量加权批发价",
+      "recorded_at": "2026-11-30T05:47:48+00:00",
+      "source": {
+        "path": "code/q2_model.py",
+        "sha256": "f37de467761c50a1875fec2f56ffc495b5d5b9487fffaedb4bb6bf85d1badfa0"
+      },
+      "unit": "元/千克",
+      "value": "11.033830"
+    },
+    "q2.final.water_root.markup": {
+      "inputs": [
+        {
+          "path": "data/附件1.csv",
+          "sha256": "bfe1571253e90c68c502dd9b28cef814da4ea64aa6e0e38a1a8c7f4e740198fc"
+        },
+        {
+          "path": "data/附件2.csv",
+          "sha256": "ea24b19cc8949ffeb4a278e2bf0d6a482bb053acbea37c762d492804ca25c5f4"
+        },
+        {
+          "path": "data/附件3.csv",
+          "sha256": "6cf720b34357bfd9edced1f8252fe58ac01b1a10e512fcc241136f84c879c477"
+        },
+        {
+          "path": "data/附件4.csv",
+          "sha256": "4384be1f4f94c5fa60f5ee7210b76781c75e31dff2fc1f87f19ef01ba3831be7"
+        }
+      ],
+      "kind": "value",
+      "note": "水生根茎类近28天实际加成率",
+      "recorded_at": "2026-11-30T05:47:48+00:00",
+      "source": {
+        "path": "code/q2_model.py",
+        "sha256": "f37de467761c50a1875fec2f56ffc495b5d5b9487fffaedb4bb6bf85d1badfa0"
+      },
+      "value": "0.350390"
+    },
+    "q2.final.water_root.price": {
+      "inputs": [
+        {
+          "path": "data/附件1.csv",
+          "sha256": "bfe1571253e90c68c502dd9b28cef814da4ea64aa6e0e38a1a8c7f4e740198fc"
+        },
+        {
+          "path": "data/附件2.csv",
+          "sha256": "ea24b19cc8949ffeb4a278e2bf0d6a482bb053acbea37c762d492804ca25c5f4"
+        },
+        {
+          "path": "data/附件3.csv",
+          "sha256": "6cf720b34357bfd9edced1f8252fe58ac01b1a10e512fcc241136f84c879c477"
+        },
+        {
+          "path": "data/附件4.csv",
+          "sha256": "4384be1f4f94c5fa60f5ee7210b76781c75e31dff2fc1f87f19ef01ba3831be7"
+        }
+      ],
+      "kind": "value",
+      "note": "水生根茎类最终成本加成价格",
+      "recorded_at": "2026-11-30T05:47:48+00:00",
+      "source": {
+        "path": "code/q2_model.py",
+        "sha256": "f37de467761c50a1875fec2f56ffc495b5d5b9487fffaedb4bb6bf85d1badfa0"
+      },
+      "unit": "元/千克",
+      "value": "14.899972"
+    },
+    "q2.final.water_root.profit_7d": {
+      "inputs": [
+        {
+          "path": "data/附件1.csv",
+          "sha256": "bfe1571253e90c68c502dd9b28cef814da4ea64aa6e0e38a1a8c7f4e740198fc"
+        },
+        {
+          "path": "data/附件2.csv",
+          "sha256": "ea24b19cc8949ffeb4a278e2bf0d6a482bb053acbea37c762d492804ca25c5f4"
+        },
+        {
+          "path": "data/附件3.csv",
+          "sha256": "6cf720b34357bfd9edced1f8252fe58ac01b1a10e512fcc241136f84c879c477"
+        },
+        {
+          "path": "data/附件4.csv",
+          "sha256": "4384be1f4f94c5fa60f5ee7210b76781c75e31dff2fc1f87f19ef01ba3831be7"
+        }
+      ],
+      "kind": "value",
+      "note": "水生根茎类最终方案7日预测收益",
+      "recorded_at": "2026-11-30T05:47:48+00:00",
+      "source": {
+        "path": "code/q2_model.py",
+        "sha256": "f37de467761c50a1875fec2f56ffc495b5d5b9487fffaedb4bb6bf85d1badfa0"
+      },
+      "unit": "元",
+      "value": "226.525675"
+    },
+    "q2.final.water_root.restock_7d": {
+      "inputs": [
+        {
+          "path": "data/附件1.csv",
+          "sha256": "bfe1571253e90c68c502dd9b28cef814da4ea64aa6e0e38a1a8c7f4e740198fc"
+        },
+        {
+          "path": "data/附件2.csv",
+          "sha256": "ea24b19cc8949ffeb4a278e2bf0d6a482bb053acbea37c762d492804ca25c5f4"
+        },
+        {
+          "path": "data/附件3.csv",
+          "sha256": "6cf720b34357bfd9edced1f8252fe58ac01b1a10e512fcc241136f84c879c477"
+        },
+        {
+          "path": "data/附件4.csv",
+          "sha256": "4384be1f4f94c5fa60f5ee7210b76781c75e31dff2fc1f87f19ef01ba3831be7"
+        }
+      ],
+      "kind": "value",
+      "note": "水生根茎类最终方案7日补货量",
+      "recorded_at": "2026-11-30T05:47:48+00:00",
+      "source": {
+        "path": "code/q2_model.py",
+        "sha256": "f37de467761c50a1875fec2f56ffc495b5d5b9487fffaedb4bb6bf85d1badfa0"
+      },
+      "unit": "千克",
+      "value": "123.629416"
+    },
+    "q2.future.total_2a_profit": {
+      "inputs": [
+        {
+          "path": "data/附件1.csv",
+          "sha256": "bfe1571253e90c68c502dd9b28cef814da4ea64aa6e0e38a1a8c7f4e740198fc"
+        },
+        {
+          "path": "data/附件2.csv",
+          "sha256": "ea24b19cc8949ffeb4a278e2bf0d6a482bb053acbea37c762d492804ca25c5f4"
+        },
+        {
+          "path": "data/附件3.csv",
+          "sha256": "6cf720b34357bfd9edced1f8252fe58ac01b1a10e512fcc241136f84c879c477"
+        },
+        {
+          "path": "data/附件4.csv",
+          "sha256": "4384be1f4f94c5fa60f5ee7210b76781c75e31dff2fc1f87f19ef01ba3831be7"
+        }
+      ],
+      "kind": "value",
+      "note": "重跑后更新的兼容证据键",
+      "recorded_at": "2026-11-30T05:50:39+00:00",
+      "source": {
+        "path": "code/q2_model.py",
+        "sha256": "f37de467761c50a1875fec2f56ffc495b5d5b9487fffaedb4bb6bf85d1badfa0"
+      },
+      "unit": "元",
+      "value": "4310.767750"
+    },
+    "q2.future.total_2a_restock": {
+      "inputs": [
+        {
+          "path": "data/附件1.csv",
+          "sha256": "bfe1571253e90c68c502dd9b28cef814da4ea64aa6e0e38a1a8c7f4e740198fc"
+        },
+        {
+          "path": "data/附件2.csv",
+          "sha256": "ea24b19cc8949ffeb4a278e2bf0d6a482bb053acbea37c762d492804ca25c5f4"
+        },
+        {
+          "path": "data/附件3.csv",
+          "sha256": "6cf720b34357bfd9edced1f8252fe58ac01b1a10e512fcc241136f84c879c477"
+        },
+        {
+          "path": "data/附件4.csv",
+          "sha256": "4384be1f4f94c5fa60f5ee7210b76781c75e31dff2fc1f87f19ef01ba3831be7"
+        }
+      ],
+      "kind": "value",
+      "note": "重跑后更新的兼容证据键",
+      "recorded_at": "2026-11-30T05:50:40+00:00",
+      "source": {
+        "path": "code/q2_model.py",
+        "sha256": "f37de467761c50a1875fec2f56ffc495b5d5b9487fffaedb4bb6bf85d1badfa0"
+      },
+      "unit": "千克",
+      "value": "2957.564539"
+    },
+    "q2.future.total_2b_profit": {
+      "inputs": [
+        {
+          "path": "data/附件1.csv",
+          "sha256": "bfe1571253e90c68c502dd9b28cef814da4ea64aa6e0e38a1a8c7f4e740198fc"
+        },
+        {
+          "path": "data/附件2.csv",
+          "sha256": "ea24b19cc8949ffeb4a278e2bf0d6a482bb053acbea37c762d492804ca25c5f4"
+        },
+        {
+          "path": "data/附件3.csv",
+          "sha256": "6cf720b34357bfd9edced1f8252fe58ac01b1a10e512fcc241136f84c879c477"
+        },
+        {
+          "path": "data/附件4.csv",
+          "sha256": "4384be1f4f94c5fa60f5ee7210b76781c75e31dff2fc1f87f19ef01ba3831be7"
+        }
+      ],
+      "kind": "value",
+      "note": "重跑后更新的兼容证据键",
+      "recorded_at": "2026-11-30T05:50:39+00:00",
+      "source": {
+        "path": "code/q2_model.py",
+        "sha256": "f37de467761c50a1875fec2f56ffc495b5d5b9487fffaedb4bb6bf85d1badfa0"
+      },
+      "unit": "元",
+      "value": "6190.092488"
+    },
+    "q2.future.total_2b_restock": {
+      "inputs": [
+        {
+          "path": "data/附件1.csv",
+          "sha256": "bfe1571253e90c68c502dd9b28cef814da4ea64aa6e0e38a1a8c7f4e740198fc"
+        },
+        {
+          "path": "data/附件2.csv",
+          "sha256": "ea24b19cc8949ffeb4a278e2bf0d6a482bb053acbea37c762d492804ca25c5f4"
+        },
+        {
+          "path": "data/附件3.csv",
+          "sha256": "6cf720b34357bfd9edced1f8252fe58ac01b1a10e512fcc241136f84c879c477"
+        },
+        {
+          "path": "data/附件4.csv",
+          "sha256": "4384be1f4f94c5fa60f5ee7210b76781c75e31dff2fc1f87f19ef01ba3831be7"
+        }
+      ],
+      "kind": "value",
+      "note": "重跑后更新的兼容证据键",
+      "recorded_at": "2026-11-30T05:50:40+00:00",
+      "source": {
+        "path": "code/q2_model.py",
+        "sha256": "f37de467761c50a1875fec2f56ffc495b5d5b9487fffaedb4bb6bf85d1badfa0"
+      },
+      "unit": "千克",
+      "value": "1832.488691"
+    },
+    "q2.future.total_profit_change": {
+      "inputs": [
+        {
+          "path": "data/附件1.csv",
+          "sha256": "bfe1571253e90c68c502dd9b28cef814da4ea64aa6e0e38a1a8c7f4e740198fc"
+        },
+        {
+          "path": "data/附件2.csv",
+          "sha256": "ea24b19cc8949ffeb4a278e2bf0d6a482bb053acbea37c762d492804ca25c5f4"
+        },
+        {
+          "path": "data/附件3.csv",
+          "sha256": "6cf720b34357bfd9edced1f8252fe58ac01b1a10e512fcc241136f84c879c477"
+        },
+        {
+          "path": "data/附件4.csv",
+          "sha256": "4384be1f4f94c5fa60f5ee7210b76781c75e31dff2fc1f87f19ef01ba3831be7"
+        }
+      ],
+      "kind": "value",
+      "note": "重跑后更新的兼容证据键",
+      "recorded_at": "2026-11-30T05:50:39+00:00",
+      "source": {
+        "path": "code/q2_model.py",
+        "sha256": "f37de467761c50a1875fec2f56ffc495b5d5b9487fffaedb4bb6bf85d1badfa0"
+      },
+      "unit": "元",
+      "value": "1879.324738"
+    },
+    "q2.scenario.price_upper_hit_days": {
+      "inputs": [
+        {
+          "path": "data/附件1.csv",
+          "sha256": "bfe1571253e90c68c502dd9b28cef814da4ea64aa6e0e38a1a8c7f4e740198fc"
+        },
+        {
+          "path": "data/附件2.csv",
+          "sha256": "ea24b19cc8949ffeb4a278e2bf0d6a482bb053acbea37c762d492804ca25c5f4"
+        },
+        {
+          "path": "data/附件3.csv",
+          "sha256": "6cf720b34357bfd9edced1f8252fe58ac01b1a10e512fcc241136f84c879c477"
+        },
+        {
+          "path": "data/附件4.csv",
+          "sha256": "4384be1f4f94c5fa60f5ee7210b76781c75e31dff2fc1f87f19ef01ba3831be7"
+        }
+      ],
+      "kind": "value",
+      "note": "2B情景价格触及130%搜索上界的品类日组合数",
+      "recorded_at": "2026-11-30T05:47:48+00:00",
+      "source": {
+        "path": "code/q2_model.py",
+        "sha256": "f37de467761c50a1875fec2f56ffc495b5d5b9487fffaedb4bb6bf85d1badfa0"
+      },
+      "unit": "天",
+      "value": "42"
+    },
+    "q2.scenario.total_2b_profit": {
+      "inputs": [
+        {
+          "path": "data/附件1.csv",
+          "sha256": "bfe1571253e90c68c502dd9b28cef814da4ea64aa6e0e38a1a8c7f4e740198fc"
+        },
+        {
+          "path": "data/附件2.csv",
+          "sha256": "ea24b19cc8949ffeb4a278e2bf0d6a482bb053acbea37c762d492804ca25c5f4"
+        },
+        {
+          "path": "data/附件3.csv",
+          "sha256": "6cf720b34357bfd9edced1f8252fe58ac01b1a10e512fcc241136f84c879c477"
+        },
+        {
+          "path": "data/附件4.csv",
+          "sha256": "4384be1f4f94c5fa60f5ee7210b76781c75e31dff2fc1f87f19ef01ba3831be7"
+        }
+      ],
+      "kind": "value",
+      "note": "2B情景分析7日预测收益，不作为最终结论",
+      "recorded_at": "2026-11-30T05:47:47+00:00",
+      "source": {
+        "path": "code/q2_model.py",
+        "sha256": "f37de467761c50a1875fec2f56ffc495b5d5b9487fffaedb4bb6bf85d1badfa0"
+      },
+      "unit": "元",
+      "value": "6190.092488"
+    },
+    "q2.scenario.total_2b_restock": {
+      "inputs": [
+        {
+          "path": "data/附件1.csv",
+          "sha256": "bfe1571253e90c68c502dd9b28cef814da4ea64aa6e0e38a1a8c7f4e740198fc"
+        },
+        {
+          "path": "data/附件2.csv",
+          "sha256": "ea24b19cc8949ffeb4a278e2bf0d6a482bb053acbea37c762d492804ca25c5f4"
+        },
+        {
+          "path": "data/附件3.csv",
+          "sha256": "6cf720b34357bfd9edced1f8252fe58ac01b1a10e512fcc241136f84c879c477"
+        },
+        {
+          "path": "data/附件4.csv",
+          "sha256": "4384be1f4f94c5fa60f5ee7210b76781c75e31dff2fc1f87f19ef01ba3831be7"
+        }
+      ],
+      "kind": "value",
+      "note": "2B情景7日补货量合计",
+      "recorded_at": "2026-11-30T05:47:47+00:00",
+      "source": {
+        "path": "code/q2_model.py",
+        "sha256": "f37de467761c50a1875fec2f56ffc495b5d5b9487fffaedb4bb6bf85d1badfa0"
+      },
+      "unit": "千克",
+      "value": "1832.488691"
+    },
+    "q2.validation.mae_2a": {
+      "inputs": [
+        {
+          "path": "data/附件1.csv",
+          "sha256": "bfe1571253e90c68c502dd9b28cef814da4ea64aa6e0e38a1a8c7f4e740198fc"
+        },
+        {
+          "path": "data/附件2.csv",
+          "sha256": "ea24b19cc8949ffeb4a278e2bf0d6a482bb053acbea37c762d492804ca25c5f4"
+        },
+        {
+          "path": "data/附件3.csv",
+          "sha256": "6cf720b34357bfd9edced1f8252fe58ac01b1a10e512fcc241136f84c879c477"
+        },
+        {
+          "path": "data/附件4.csv",
+          "sha256": "4384be1f4f94c5fa60f5ee7210b76781c75e31dff2fc1f87f19ef01ba3831be7"
+        }
+      ],
+      "kind": "value",
+      "note": "销量加权成本重跑后的留出验证2A MAE",
+      "recorded_at": "2026-11-30T05:47:47+00:00",
+      "source": {
+        "path": "code/q2_model.py",
+        "sha256": "f37de467761c50a1875fec2f56ffc495b5d5b9487fffaedb4bb6bf85d1badfa0"
+      },
+      "unit": "千克",
+      "value": "18.164685"
+    },
+    "q2.validation.mae_2b": {
+      "inputs": [
+        {
+          "path": "data/附件1.csv",
+          "sha256": "bfe1571253e90c68c502dd9b28cef814da4ea64aa6e0e38a1a8c7f4e740198fc"
+        },
+        {
+          "path": "data/附件2.csv",
+          "sha256": "ea24b19cc8949ffeb4a278e2bf0d6a482bb053acbea37c762d492804ca25c5f4"
+        },
+        {
+          "path": "data/附件3.csv",
+          "sha256": "6cf720b34357bfd9edced1f8252fe58ac01b1a10e512fcc241136f84c879c477"
+        },
+        {
+          "path": "data/附件4.csv",
+          "sha256": "4384be1f4f94c5fa60f5ee7210b76781c75e31dff2fc1f87f19ef01ba3831be7"
+        }
+      ],
+      "kind": "value",
+      "note": "销量加权成本重跑后的留出验证2B MAE",
+      "recorded_at": "2026-11-30T05:47:47+00:00",
+      "source": {
+        "path": "code/q2_model.py",
+        "sha256": "f37de467761c50a1875fec2f56ffc495b5d5b9487fffaedb4bb6bf85d1badfa0"
+      },
+      "unit": "千克",
+      "value": "14.609819"
+    },
+    "q2.validation.rmse_2a": {
+      "inputs": [
+        {
+          "path": "data/附件1.csv",
+          "sha256": "bfe1571253e90c68c502dd9b28cef814da4ea64aa6e0e38a1a8c7f4e740198fc"
+        },
+        {
+          "path": "data/附件2.csv",
+          "sha256": "ea24b19cc8949ffeb4a278e2bf0d6a482bb053acbea37c762d492804ca25c5f4"
+        },
+        {
+          "path": "data/附件3.csv",
+          "sha256": "6cf720b34357bfd9edced1f8252fe58ac01b1a10e512fcc241136f84c879c477"
+        },
+        {
+          "path": "data/附件4.csv",
+          "sha256": "4384be1f4f94c5fa60f5ee7210b76781c75e31dff2fc1f87f19ef01ba3831be7"
+        }
+      ],
+      "kind": "value",
+      "note": "销量加权成本重跑后的留出验证2A RMSE",
+      "recorded_at": "2026-11-30T05:47:47+00:00",
+      "source": {
+        "path": "code/q2_model.py",
+        "sha256": "f37de467761c50a1875fec2f56ffc495b5d5b9487fffaedb4bb6bf85d1badfa0"
+      },
+      "unit": "千克",
+      "value": "28.208798"
+    },
+    "q2.validation.rmse_2b": {
+      "inputs": [
+        {
+          "path": "data/附件1.csv",
+          "sha256": "bfe1571253e90c68c502dd9b28cef814da4ea64aa6e0e38a1a8c7f4e740198fc"
+        },
+        {
+          "path": "data/附件2.csv",
+          "sha256": "ea24b19cc8949ffeb4a278e2bf0d6a482bb053acbea37c762d492804ca25c5f4"
+        },
+        {
+          "path": "data/附件3.csv",
+          "sha256": "6cf720b34357bfd9edced1f8252fe58ac01b1a10e512fcc241136f84c879c477"
+        },
+        {
+          "path": "data/附件4.csv",
+          "sha256": "4384be1f4f94c5fa60f5ee7210b76781c75e31dff2fc1f87f19ef01ba3831be7"
+        }
+      ],
+      "kind": "value",
+      "note": "销量加权成本重跑后的留出验证2B RMSE",
+      "recorded_at": "2026-11-30T05:47:46+00:00",
+      "source": {
+        "path": "code/q2_model.py",
+        "sha256": "f37de467761c50a1875fec2f56ffc495b5d5b9487fffaedb4bb6bf85d1badfa0"
+      },
+      "unit": "千克",
+      "value": "25.690703"
+    }
+  },
+  "version": 1
+}

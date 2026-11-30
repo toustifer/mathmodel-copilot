@@ -11,7 +11,7 @@ description: 数学建模竞赛助手（国赛 CUMCM、美赛 MCM/ICM、各类�
 
 1. **不编造结果。** 论文中的每个数值和图表必须来自本次实际运行的代码。代码没跑通就如实说没跑通，不写“预期结果”。
 2. **关键判断交给队员。** 审题理解、模型选择、是否采纳某个结果，都先给出选项和理由，等队员确认后再继续，并记入 `decisions.md`。
-3. **结果先登记再进论文。** 数值在论文草稿里只写占位符 `{{ev:键名}}`，由工具替换。不手写结果数字。
+3. **结果先登记再进论文。** 脚本算出来的数值在论文草稿里只写占位符 `{{ev:键名}}`，由工具替换，不手写。题目给定的数和自己设定的参数（如“未来 7 天”“价格上限 130%”）不是计算结果，照常用数字书写。
 
 ## 证据链工具
 
@@ -20,13 +20,17 @@ description: 数学建模竞赛助手（国赛 CUMCM、美赛 MCM/ICM、各类�
 | 命令 | 作用 |
 |---|---|
 | `EV init <目录>` | 创建工作区：`problem/ data/ code/ results/ figures/ paper/`、`evidence.json`、`decisions.md` |
-| `EV record q1.rmse --value 0.12 --source code/q1.py --input data/a.csv` | 登记数值，同时记下脚本和数据的哈希 |
+| `EV record q1.rmse --from results/q1.json --field rmse --format .3f --source code/q1.py --input data/a.csv` | 登记数值：值从脚本输出的 JSON 里读取，并按论文要用的精度格式化；同时记下脚本、数据和结果文件的哈希 |
+| `EV record q1.n --value 12 --source code/q1.py` | 脚本没有输出 JSON 时直接给值。尽量不用，因为工具无法核对这个值 |
 | `EV record q1.fig_fit --file figures/q1_fit.png --source code/q1.py` | 登记图表 |
+| `EV decide --stage 选模型 --decision "问题一用熵权 TOPSIS" --rejected AHP --reason "权重客观" --by 小王` | 向 `decisions.md` 的表格追加一行 |
 | `EV status` | 列出已登记结果，标出过期项 |
 | `EV check` | 检查 `paper/` 下的 `.md`、`.tex`：占位符是否都已登记、图是否都有来源、代码或数据是否在登记后被改过 |
 | `EV render` | 检查通过后，把占位符替换成数值，输出到 `paper/build/` |
 
 在工作区内的任意子目录运行即可；否则加 `--workspace <目录>`。
+
+`decisions.md` 只用 `EV decide` 追加，不要改写它的结构，其他工具要读这张表。待确认事项写在给队员的汇报里，不写进这个文件。
 
 ## 工作流程
 
@@ -41,19 +45,22 @@ description: 数学建模竞赛助手（国赛 CUMCM、美赛 MCM/ICM、各类�
 - 逐问重述：要求什么、给了什么、输出是什么形式。
 - 列出题目没说清的地方，以及每处可选的理解方式。
 - 检查数据：规模、缺失、异常值、单位。先跑代码看，不凭文件名猜。
+- 附件是 Excel 且较大时，先写一个脚本把它转成 CSV 存到 `data/`，之后的脚本都读 CSV。大的 xlsx 每读一次可能要一两分钟。
 - 写入 `problem/analysis.md`。**停，等队员确认理解。**
 
 ### 3. 选模型
 
 每一问给出两到三个候选模型，说明各自的假设、所需数据、实现难度和主要风险，再给出推荐。常见题型的候选方向见 [references/model-selection.md](references/model-selection.md)。
 
-**停，由队员选定。** 把选择、放弃的方案和理由记入 `decisions.md`。
+**停，由队员选定。** 用 `EV decide` 记下选择、放弃的方案和理由。
 
 ### 4. 求解
 
 - 代码放在 `code/`，一问一个脚本，可从工作区根目录直接运行。固定随机种子。
+- 每个脚本把要进论文的数值写进 `results/` 下的一个 JSON 文件，登记时用 `--from` 读取，不要从终端输出里抄数。
+- 图里有中文时先设置中文字体（Windows 上可用 `Microsoft YaHei`），并关闭 `axes.unicode_minus`，画完打开图确认没有方框。
 - 先做最简单的基线，再做选定的模型，这样结果有参照。
-- 每次脚本跑通后，立即用 `EV record` 登记要进论文的数值和图。键名用 `q问号.含义`，如 `q2.optimal_cost`。
+- 每次脚本跑通后，立即用 `EV record` 登记要进论文的数值和图。键名用 `q问号.含义`，如 `q2.optimal_cost`。用 `--format` 定好论文里的有效位数，不要把十几位小数带进论文。
 - 改了代码或数据就重跑并重新登记，否则 `EV check` 会判为过期。
 
 ### 5. 检验
@@ -67,10 +74,13 @@ description: 数学建模竞赛助手（国赛 CUMCM、美赛 MCM/ICM、各类�
 
 结果不理想时如实报告，并和队员讨论是换模型还是在论文中写明局限。
 
+重跑后如果检验结论变了（例如原先不如基线的模型现在更好），先告诉队员并请他们重新决定，不要沿用旧决定继续写。
+
 ### 6. 写论文
 
 - 结构见 [references/paper-outline.md](references/paper-outline.md)。先给提纲，队员确认后再写正文。
-- 草稿写在 `paper/`，数值一律用占位符，图引用 `figures/` 下已登记的文件。
+- 草稿写在 `paper/`，计算结果一律用占位符，图引用 `figures/` 下已登记的文件。
+- 题目要求给出的方案（如逐日的补货量和定价）要在正文或附表里完整列出，不能只写“见结果文件”。
 - 写完运行 `EV check`，修到通过，再运行 `EV render` 生成终稿。
 - 摘要里的数字也用占位符，保证和正文一致。
 

@@ -99,8 +99,12 @@ def cmd_init(args: argparse.Namespace) -> int:
 
 def cmd_record(args: argparse.Namespace) -> int:
     workspace = resolve_workspace(args)
-    if (args.value is None) == (args.file is None):
-        raise EvidenceError("--value 和 --file 必须且只能给一个。")
+    if sum(option is not None for option in (args.value, args.file, args.from_json)) != 1:
+        raise EvidenceError("--value、--file、--from 必须且只能给一个。")
+    if (args.field is None) != (args.from_json is None):
+        raise EvidenceError("--from 和 --field 必须一起使用。")
+    if args.format and args.from_json is None:
+        raise EvidenceError("--format 只能和 --from 一起使用。")
     if not PLACEHOLDER.fullmatch("{{ev:" + args.key + "}}"):
         raise EvidenceError("键名只能用字母、数字、点、下划线和连字符。")
 
@@ -109,7 +113,12 @@ def cmd_record(args: argparse.Namespace) -> int:
         "inputs": [fingerprint(workspace, item, "输入数据") for item in args.input],
         "recorded_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
     }
-    if args.value is not None:
+    if args.from_json is not None:
+        derived = fingerprint(workspace, args.from_json, "结果文件")
+        record["kind"] = "value"
+        record["value"] = read_field(workspace / derived["path"], args.field, args.format)
+        record["derived_from"] = {**derived, "field": args.field}
+    elif args.value is not None:
         record["kind"] = "value"
         record["value"] = args.value
     else:
@@ -124,7 +133,48 @@ def cmd_record(args: argparse.Namespace) -> int:
     replaced = args.key in ledger["records"]
     ledger["records"][args.key] = record
     save_ledger(workspace, ledger)
-    print(f"{'已更新' if replaced else '已登记'} {args.key}")
+    shown = record["value"] if record["kind"] == "value" else record["artifact"]["path"]
+    print(f"{'已更新' if replaced else '已登记'} {args.key} = {shown}")
+    return 0
+
+
+def read_field(path: Path, field: str, spec: str | None) -> str:
+    try:
+        value = json.loads(path.read_text(encoding="utf-8-sig"))
+    except (ValueError, UnicodeDecodeError) as exc:
+        raise EvidenceError(f"结果文件不是有效的 JSON：{path.name}") from exc
+    for part in field.split("."):
+        if isinstance(value, dict) and part in value:
+            value = value[part]
+        elif isinstance(value, list) and part.isdigit() and int(part) < len(value):
+            value = value[int(part)]
+        else:
+            raise EvidenceError(f"结果文件中找不到字段 {field}")
+    if isinstance(value, (dict, list)) or value is None or isinstance(value, bool):
+        raise EvidenceError(f"字段 {field} 不是数值或文本")
+    if spec:
+        try:
+            return format(value, spec)
+        except (ValueError, TypeError) as exc:
+            raise EvidenceError(f"格式 {spec} 不适用于字段 {field}") from exc
+    return str(value)
+
+
+def cmd_decide(args: argparse.Namespace) -> int:
+    workspace = resolve_workspace(args)
+    path = workspace / "decisions.md"
+    text = path.read_text(encoding="utf-8") if path.is_file() else ""
+    header = DECISIONS_TEMPLATE[DECISIONS_TEMPLATE.index("| 时间") :]
+    if "| 时间 | 阶段 | 决定 |" not in text:
+        text = (text.rstrip("\n") + "\n\n" if text.strip() else DECISIONS_TEMPLATE[: -len(header)]) + header
+
+    def cell(value: str) -> str:
+        return " ".join(value.split()).replace("|", "／")
+
+    stamp = datetime.now().strftime("%Y-%m-%d %H:%M")
+    row = [stamp, args.stage, args.decision, args.rejected or "—", args.reason, args.by]
+    path.write_text(text.rstrip("\n") + "\n| " + " | ".join(cell(item) for item in row) + " |\n", encoding="utf-8")
+    print(f"已记录决策：{cell(args.decision)}")
     return 0
 
 
@@ -132,6 +182,8 @@ def stale_reasons(workspace: Path, record: dict) -> list[str]:
     reasons = []
     tracked = [("来源脚本", record["source"])]
     tracked += [("输入数据", item) for item in record.get("inputs", [])]
+    if record.get("derived_from"):
+        tracked.append(("结果文件", record["derived_from"]))
     if record["kind"] == "file":
         tracked.append(("产物文件", record["artifact"]))
     for label, item in tracked:
@@ -266,15 +318,20 @@ def resolve_workspace(args: argparse.Namespace) -> Path:
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(description="数学建模证据链工具")
     parser.add_argument("--workspace", help="工作区目录，默认从当前目录向上查找")
+    shared = argparse.ArgumentParser(add_help=False)
+    shared.add_argument("--workspace", default=argparse.SUPPRESS, help=argparse.SUPPRESS)
     commands = parser.add_subparsers(dest="command", required=True)
 
     init = commands.add_parser("init", help="创建工作区")
     init.add_argument("directory")
     init.set_defaults(handler=cmd_init)
 
-    record = commands.add_parser("record", help="登记一个结果或图表")
+    record = commands.add_parser("record", parents=[shared], help="登记一个结果或图表")
     record.add_argument("key", help="如 q1.rmse、q2.fig_fit")
-    record.add_argument("--value", help="数值结果，按论文中要出现的写法给出")
+    record.add_argument("--from", dest="from_json", help="脚本输出的 JSON 结果文件，数值从中读取")
+    record.add_argument("--field", help="--from 文件中的字段，嵌套用点分隔，如 q1.rmse")
+    record.add_argument("--format", help="数值格式，如 .3f、.1%%、,.2f")
+    record.add_argument("--value", help="直接给出数值；脚本没有输出 JSON 时才用")
     record.add_argument("--file", help="图表等产物文件")
     record.add_argument("--source", required=True, help="产生该结果的脚本")
     record.add_argument("--input", action="append", default=[], help="用到的数据文件，可重复")
@@ -282,15 +339,23 @@ def build_parser() -> argparse.ArgumentParser:
     record.add_argument("--note", help="备注")
     record.set_defaults(handler=cmd_record)
 
-    check = commands.add_parser("check", help="检查论文中的结果能否追到代码和数据")
+    decide = commands.add_parser("decide", parents=[shared], help="向 decisions.md 追加一条决策")
+    decide.add_argument("--stage", required=True, help="阶段，如 审题、选模型")
+    decide.add_argument("--decision", required=True, help="决定了什么")
+    decide.add_argument("--rejected", help="放弃的方案")
+    decide.add_argument("--reason", required=True, help="理由")
+    decide.add_argument("--by", required=True, help="做决定的队员")
+    decide.set_defaults(handler=cmd_decide)
+
+    check = commands.add_parser("check", parents=[shared], help="检查论文中的结果能否追到代码和数据")
     check.add_argument("paper", nargs="*", help="论文文件，默认 paper/ 下的 .md 和 .tex")
     check.set_defaults(handler=cmd_check)
 
-    render = commands.add_parser("render", help="检查通过后把占位符替换为数值")
+    render = commands.add_parser("render", parents=[shared], help="检查通过后把占位符替换为数值")
     render.add_argument("paper", nargs="*", help="论文文件，默认 paper/ 下的 .md 和 .tex")
     render.set_defaults(handler=cmd_render)
 
-    status = commands.add_parser("status", help="列出已登记的结果及是否过期")
+    status = commands.add_parser("status", parents=[shared], help="列出已登记的结果及是否过期")
     status.set_defaults(handler=cmd_status)
     return parser
 

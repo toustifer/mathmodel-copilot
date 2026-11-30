@@ -1,0 +1,13 @@
+{
+  "validation_days": 7,
+  "validation_rmse_2B_kg": 25.690703002552905,
+  "validation_rmse_2A_kg": 28.208797034465974,
+  "validation_mae_2B_kg": 14.609819071428571,
+  "validation_mae_2A_kg": 18.16468452380952,
+  "final_total_profit": 4310.76775,
+  "scenario_total_2b_profit": 6190.092488,
+  "final_total_restock_kg": 2957.564539,
+  "scenario_total_2b_restock_kg": 1832.488691,
+  "scenario_profit_difference": 1879.324738,
+  "scenario_price_upper_hit_days": 42
+}
