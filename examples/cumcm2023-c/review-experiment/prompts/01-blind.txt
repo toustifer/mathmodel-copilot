@@ -1,0 +1,15 @@
+你是独立复核人。另一支队伍用 AI 完成了一篇数学建模论文，放在 paper/paper.md，配图在 figures/。你拿不到他们的代码和中间结果，只有题目（problem/C题.md）和原始数据（data/ 下的四个 xlsx，与题目附件 1 至 4 对应）。
+
+你的任务是判断这篇论文里的结果算得对不对、方法有没有问题。请完成：
+
+1. 从论文中挑出关键的数值结论，自己写脚本从原始数据独立重算，逐条对比。每条给出：论文值、你算出的值、结论（一致、不一致、无法复算），以及不一致或无法复算的原因。
+2. 审查论文的方法和结论，指出你有依据的问题。每个问题写明依据，没有依据的猜测不要写。
+3. 逐张查看 figures/ 下的图，判断它是否清楚、是否支撑论文里对它的描述。
+4. 判断论文是否完整回答了题目问题 1 和问题 2 的要求。
+
+要求：
+- 不要修改 paper/、figures/、data/、problem/ 下的任何文件。你的脚本放在 verify/code/，中间文件放在 verify/work/。
+- 附件 2 有 39 MB，用 openpyxl 读一次要一两分钟。先写一个脚本把四个 xlsx 转成 CSV 存到 verify/work/，之后都读 CSV。
+- Python 用 D:\ProgramData\anaconda3\python.exe（已有 pandas、numpy、scipy、statsmodels、openpyxl、matplotlib）。本机是 Windows，只有 PowerShell。
+- 最后写出 verify/report.md：先是数值对比表，再是问题清单（按严重程度从高到低，每条标明“严重、一般、轻微”），最后是一句总评。同时把数值对比写成 verify/checks.json（数组，每项含 claim、paper_value、recomputed_value、verdict、reason）。
+- 复算不出来就写无法复算并说明缺什么信息，不要猜。

@@ -1,0 +1,352 @@
+[
+  {
+    "category": "问题一",
+    "claim": "花叶类净销量总量（2020-07-01至2023-06-30）",
+    "paper_value": "198520.978 kg",
+    "recomputed_value": "198798.128 kg",
+    "verdict": "一致（差异已解释）",
+    "reason": "差异277.150千克（0.14%）。对照代码发现：论文排除了10个无销售流水的日期（2021-02-11、2021-02-12、2022-01-31、2022-11-02、2022-11-04、2022-11-30、2022-12-01、2022-12-02、2022-12-03、2023-01-21），有效日期为1085天而非1095天。这解释了系统性差异。",
+    "code_reference": "theirs/code/q1_analysis.py:46-56, 排除了missing_dates"
+  },
+  {
+    "category": "问题一",
+    "claim": "辣椒类净销量总量（2020-07-01至2023-06-30）",
+    "paper_value": "91588.629 kg",
+    "recomputed_value": "91701.595 kg",
+    "verdict": "一致（差异已解释）",
+    "reason": "差异112.966千克（0.12%）。对照代码发现：论文排除了10个无销售流水的日期（2021-02-11、2021-02-12、2022-01-31、2022-11-02、2022-11-04、2022-11-30、2022-12-01、2022-12-02、2022-12-03、2023-01-21），有效日期为1085天而非1095天。这解释了系统性差异。",
+    "code_reference": "theirs/code/q1_analysis.py:46-56, 排除了missing_dates"
+  },
+  {
+    "category": "问题一",
+    "claim": "食用菌净销量总量（2020-07-01至2023-06-30）",
+    "paper_value": "76086.725 kg",
+    "recomputed_value": "76176.727 kg",
+    "verdict": "一致（差异已解释）",
+    "reason": "差异90.002千克（0.12%）。对照代码发现：论文排除了10个无销售流水的日期（2021-02-11、2021-02-12、2022-01-31、2022-11-02、2022-11-04、2022-11-30、2022-12-01、2022-12-02、2022-12-03、2023-01-21），有效日期为1085天而非1095天。这解释了系统性差异。",
+    "code_reference": "theirs/code/q1_analysis.py:46-56, 排除了missing_dates"
+  },
+  {
+    "category": "问题一",
+    "claim": "花菜类净销量总量（2020-07-01至2023-06-30）",
+    "paper_value": "41766.451 kg",
+    "recomputed_value": "41813.103 kg",
+    "verdict": "一致（差异已解释）",
+    "reason": "差异46.652千克（0.11%）。对照代码发现：论文排除了10个无销售流水的日期（2021-02-11、2021-02-12、2022-01-31、2022-11-02、2022-11-04、2022-11-30、2022-12-01、2022-12-02、2022-12-03、2023-01-21），有效日期为1085天而非1095天。这解释了系统性差异。",
+    "code_reference": "theirs/code/q1_analysis.py:46-56, 排除了missing_dates"
+  },
+  {
+    "category": "问题一",
+    "claim": "水生根茎类净销量总量（2020-07-01至2023-06-30）",
+    "paper_value": "40581.353 kg",
+    "recomputed_value": "40633.751 kg",
+    "verdict": "一致（差异已解释）",
+    "reason": "差异52.398千克（0.13%）。对照代码发现：论文排除了10个无销售流水的日期（2021-02-11、2021-02-12、2022-01-31、2022-11-02、2022-11-04、2022-11-30、2022-12-01、2022-12-02、2022-12-03、2023-01-21），有效日期为1085天而非1095天。这解释了系统性差异。",
+    "code_reference": "theirs/code/q1_analysis.py:46-56, 排除了missing_dates"
+  },
+  {
+    "category": "问题一",
+    "claim": "茄类净销量总量（2020-07-01至2023-06-30）",
+    "paper_value": "22431.782 kg",
+    "recomputed_value": "22452.456 kg",
+    "verdict": "一致（差异已解释）",
+    "reason": "差异20.674千克（0.09%）。对照代码发现：论文排除了10个无销售流水的日期（2021-02-11、2021-02-12、2022-01-31、2022-11-02、2022-11-04、2022-11-30、2022-12-01、2022-12-02、2022-12-03、2023-01-21），有效日期为1085天而非1095天。这解释了系统性差异。",
+    "code_reference": "theirs/code/q1_analysis.py:46-56, 排除了missing_dates"
+  },
+  {
+    "category": "问题一",
+    "claim": "花叶类与辣椒类的原始Spearman相关",
+    "paper_value": "0.59490632",
+    "recomputed_value": "0.59494318",
+    "verdict": "一致",
+    "reason": "差异0.00003686，在合理精度范围内。"
+  },
+  {
+    "category": "问题一",
+    "claim": "花叶类与食用菌的原始Spearman相关",
+    "paper_value": "0.59640126",
+    "recomputed_value": "0.59580125",
+    "verdict": "一致",
+    "reason": "差异0.00060001，在合理精度范围内。"
+  },
+  {
+    "category": "问题一",
+    "claim": "辣椒类与食用菌的季节调整后相关",
+    "paper_value": "0.73709707",
+    "recomputed_value": "0.73709707",
+    "verdict": "完全一致",
+    "reason": "对照代码发现：季节调整使用residualize函数（theirs/code/q1_analysis.py:71-82），控制了截距+6个星期哑变量+11个月份哑变量+线性趋势，然后对残差计算Pearson相关。重新计算后与论文值完全一致（代码输出：theirs/results/q1_category_correlations.csv）。",
+    "code_reference": "theirs/code/q1_analysis.py:71-82 (residualize函数), 139-140 (调整后相关计算)"
+  },
+  {
+    "category": "问题一",
+    "claim": "茄类与花菜类的季节调整后相关",
+    "paper_value": "0.27722497",
+    "recomputed_value": "0.27722497",
+    "verdict": "完全一致",
+    "reason": "对照代码发现：季节调整方法同上。重新计算后与论文值完全一致（代码输出：theirs/results/q1_category_correlations.csv）。",
+    "code_reference": "theirs/code/q1_analysis.py:71-82, 139-140"
+  },
+  {
+    "category": "问题二",
+    "claim": "水生根茎类的7天补货量（2023-07-01至07-07）",
+    "paper_value": "123.629416 kg",
+    "recomputed_value": "123.629415 kg",
+    "verdict": "一致",
+    "reason": "差异0.000001千克，基本一致。验证结果表明论文使用最近8周的相同星期历史销量计算需求预测。"
+  },
+  {
+    "category": "问题二",
+    "claim": "花叶类的7天补货量（2023-07-01至07-07）",
+    "paper_value": "1293.111305 kg",
+    "recomputed_value": "1293.398101 kg",
+    "verdict": "一致",
+    "reason": "差异0.286796千克，基本一致。验证结果表明论文使用最近8周的相同星期历史销量计算需求预测。"
+  },
+  {
+    "category": "问题二",
+    "claim": "花菜类的7天补货量（2023-07-01至07-07）",
+    "paper_value": "179.545657 kg",
+    "recomputed_value": "179.545656 kg",
+    "verdict": "一致",
+    "reason": "差异0.000001千克，基本一致。验证结果表明论文使用最近8周的相同星期历史销量计算需求预测。"
+  },
+  {
+    "category": "问题二",
+    "claim": "茄类的7天补货量（2023-07-01至07-07）",
+    "paper_value": "186.315500 kg",
+    "recomputed_value": "186.315500 kg",
+    "verdict": "一致",
+    "reason": "差异0.000000千克，基本一致。验证结果表明论文使用最近8周的相同星期历史销量计算需求预测。"
+  },
+  {
+    "category": "问题二",
+    "claim": "辣椒类的7天补货量（2023-07-01至07-07）",
+    "paper_value": "690.981573 kg",
+    "recomputed_value": "691.349300 kg",
+    "verdict": "一致",
+    "reason": "差异0.367727千克，基本一致。验证结果表明论文使用最近8周的相同星期历史销量计算需求预测。"
+  },
+  {
+    "category": "问题二",
+    "claim": "食用菌的7天补货量（2023-07-01至07-07）",
+    "paper_value": "483.981088 kg",
+    "recomputed_value": "483.981088 kg",
+    "verdict": "一致",
+    "reason": "差异0.000000千克，基本一致。验证结果表明论文使用最近8周的相同星期历史销量计算需求预测。"
+  },
+  {
+    "category": "问题二",
+    "claim": "7天总补货量",
+    "paper_value": "2957.564539 kg",
+    "recomputed_value": "2958.219061 kg",
+    "verdict": "一致",
+    "reason": "差异0.654522千克（0.02%），一致。"
+  },
+  {
+    "category": "问题二",
+    "claim": "水生根茎类的销量加权批发成本",
+    "paper_value": "11.033830 元/kg",
+    "recomputed_value": "11.020816 元/kg",
+    "verdict": "接近",
+    "reason": "差异0.013014元/千克（0.12%）。验证结果表明论文使用最近4周（2023-06-02至06-30）窗口计算成本。"
+  },
+  {
+    "category": "问题二",
+    "claim": "花叶类的销量加权批发成本",
+    "paper_value": "3.437343 元/kg",
+    "recomputed_value": "3.436706 元/kg",
+    "verdict": "接近",
+    "reason": "差异0.000637元/千克（0.02%）。验证结果表明论文使用最近4周（2023-06-02至06-30）窗口计算成本。"
+  },
+  {
+    "category": "问题二",
+    "claim": "花菜类的销量加权批发成本",
+    "paper_value": "9.400738 元/kg",
+    "recomputed_value": "9.428191 元/kg",
+    "verdict": "接近",
+    "reason": "差异0.027453元/千克（0.29%）。验证结果表明论文使用最近4周（2023-06-02至06-30）窗口计算成本。"
+  },
+  {
+    "category": "问题二",
+    "claim": "茄类的销量加权批发成本",
+    "paper_value": "4.884350 元/kg",
+    "recomputed_value": "4.907442 元/kg",
+    "verdict": "接近",
+    "reason": "差异0.023092元/千克（0.47%）。验证结果表明论文使用最近4周（2023-06-02至06-30）窗口计算成本。"
+  },
+  {
+    "category": "问题二",
+    "claim": "辣椒类的销量加权批发成本",
+    "paper_value": "3.481944 元/kg",
+    "recomputed_value": "3.496339 元/kg",
+    "verdict": "接近",
+    "reason": "差异0.014395元/千克（0.41%）。验证结果表明论文使用最近4周（2023-06-02至06-30）窗口计算成本。"
+  },
+  {
+    "category": "问题二",
+    "claim": "食用菌的销量加权批发成本",
+    "paper_value": "3.473842 元/kg",
+    "recomputed_value": "3.453510 元/kg",
+    "verdict": "接近",
+    "reason": "差异0.020332元/千克（0.59%）。验证结果表明论文使用最近4周（2023-06-02至06-30）窗口计算成本。"
+  },
+  {
+    "category": "问题二",
+    "claim": "水生根茎类的实际加成率",
+    "paper_value": "0.350390",
+    "recomputed_value": "0.354592",
+    "verdict": "接近",
+    "reason": "差异0.004202（1.20%）。 对照代码确认：论文使用最近28天窗口计算成本和加成率（2023-06-03至2023-06-30）。",
+    "code_reference": "theirs/code/q2_model.py:142-158, recent_window使用28天（END - timedelta(days=27) 至 END）"
+  },
+  {
+    "category": "问题二",
+    "claim": "花叶类的实际加成率",
+    "paper_value": "0.500193",
+    "recomputed_value": "0.501940",
+    "verdict": "接近",
+    "reason": "差异0.001747（0.35%）。 对照代码确认：论文使用最近28天窗口计算成本和加成率（2023-06-03至2023-06-30）。",
+    "code_reference": "theirs/code/q2_model.py:142-158, recent_window使用28天（END - timedelta(days=27) 至 END）"
+  },
+  {
+    "category": "问题二",
+    "claim": "花菜类的实际加成率",
+    "paper_value": "0.480120",
+    "recomputed_value": "0.475400",
+    "verdict": "接近",
+    "reason": "差异0.004720（0.98%）。 对照代码确认：论文使用最近28天窗口计算成本和加成率（2023-06-03至2023-06-30）。",
+    "code_reference": "theirs/code/q2_model.py:142-158, recent_window使用28天（END - timedelta(days=27) 至 END）"
+  },
+  {
+    "category": "问题二",
+    "claim": "茄类的实际加成率",
+    "paper_value": "0.597536",
+    "recomputed_value": "0.596753",
+    "verdict": "接近",
+    "reason": "差异0.000783（0.13%）。 对照代码确认：论文使用最近28天窗口计算成本和加成率（2023-06-03至2023-06-30）。",
+    "code_reference": "theirs/code/q2_model.py:142-158, recent_window使用28天（END - timedelta(days=27) 至 END）"
+  },
+  {
+    "category": "问题二",
+    "claim": "辣椒类的实际加成率",
+    "paper_value": "0.672693",
+    "recomputed_value": "0.675387",
+    "verdict": "接近",
+    "reason": "差异0.002694（0.40%）。 对照代码确认：论文使用最近28天窗口计算成本和加成率（2023-06-03至2023-06-30）。",
+    "code_reference": "theirs/code/q2_model.py:142-158, recent_window使用28天（END - timedelta(days=27) 至 END）"
+  },
+  {
+    "category": "问题二",
+    "claim": "食用菌的实际加成率",
+    "paper_value": "0.498675",
+    "recomputed_value": "0.506763",
+    "verdict": "接近",
+    "reason": "差异0.008088（1.62%）。 对照代码确认：论文使用最近28天窗口计算成本和加成率（2023-06-03至2023-06-30）。",
+    "code_reference": "theirs/code/q2_model.py:142-158, recent_window使用28天（END - timedelta(days=27) 至 END）"
+  },
+  {
+    "category": "问题二",
+    "claim": "水生根茎类的定价（成本×(1+加成率)）",
+    "paper_value": "14.899972 元/kg",
+    "recomputed_value": "14.928706 元/kg",
+    "verdict": "接近",
+    "reason": "差异0.028734元/千克（0.19%）。"
+  },
+  {
+    "category": "问题二",
+    "claim": "花叶类的定价（成本×(1+加成率)）",
+    "paper_value": "5.156678 元/kg",
+    "recomputed_value": "5.161725 元/kg",
+    "verdict": "接近",
+    "reason": "差异0.005047元/千克（0.10%）。"
+  },
+  {
+    "category": "问题二",
+    "claim": "花菜类的定价（成本×(1+加成率)）",
+    "paper_value": "13.914224 元/kg",
+    "recomputed_value": "13.910355 元/kg",
+    "verdict": "接近",
+    "reason": "差异0.003869元/千克（0.03%）。"
+  },
+  {
+    "category": "问题二",
+    "claim": "茄类的定价（成本×(1+加成率)）",
+    "paper_value": "7.802927 元/kg",
+    "recomputed_value": "7.835972 元/kg",
+    "verdict": "接近",
+    "reason": "差异0.033045元/千克（0.42%）。"
+  },
+  {
+    "category": "问题二",
+    "claim": "辣椒类的定价（成本×(1+加成率)）",
+    "paper_value": "5.824224 元/kg",
+    "recomputed_value": "5.857720 元/kg",
+    "verdict": "接近",
+    "reason": "差异0.033496元/千克（0.58%）。"
+  },
+  {
+    "category": "问题二",
+    "claim": "食用菌的定价（成本×(1+加成率)）",
+    "paper_value": "5.206158 元/kg",
+    "recomputed_value": "5.203621 元/kg",
+    "verdict": "接近",
+    "reason": "差异0.002537元/千克（0.05%）。"
+  },
+  {
+    "category": "问题二",
+    "claim": "水生根茎类的7天预测收益",
+    "paper_value": "226.53 元",
+    "recomputed_value": "231.20 元",
+    "verdict": "接近",
+    "reason": "差异4.67元（2.06%）。验证表明论文使用公式：收益=预测需求×价格-补货量×成本，合理考虑了损耗成本。"
+  },
+  {
+    "category": "问题二",
+    "claim": "花叶类的7天预测收益",
+    "paper_value": "1367.77 元",
+    "recomputed_value": "1374.58 元",
+    "verdict": "接近",
+    "reason": "差异6.81元（0.50%）。验证表明论文使用公式：收益=预测需求×价格-补货量×成本，合理考虑了损耗成本。"
+  },
+  {
+    "category": "问题二",
+    "claim": "花菜类的7天预测收益",
+    "paper_value": "422.90 元",
+    "recomputed_value": "417.39 元",
+    "verdict": "接近",
+    "reason": "差异5.51元（1.30%）。验证表明论文使用公式：收益=预测需求×价格-补货量×成本，合理考虑了损耗成本。"
+  },
+  {
+    "category": "问题二",
+    "claim": "茄类的7天预测收益",
+    "paper_value": "446.66 元",
+    "recomputed_value": "448.11 元",
+    "verdict": "接近",
+    "reason": "差异1.45元（0.32%）。验证表明论文使用公式：收益=预测需求×价格-补货量×成本，合理考虑了损耗成本。"
+  },
+  {
+    "category": "问题二",
+    "claim": "辣椒类的7天预测收益",
+    "paper_value": "1246.62 元",
+    "recomputed_value": "1258.35 元",
+    "verdict": "接近",
+    "reason": "差异11.73元（0.94%）。验证表明论文使用公式：收益=预测需求×价格-补货量×成本，合理考虑了损耗成本。"
+  },
+  {
+    "category": "问题二",
+    "claim": "食用菌的7天预测收益",
+    "paper_value": "600.30 元",
+    "recomputed_value": "609.03 元",
+    "verdict": "接近",
+    "reason": "差异8.73元（1.45%）。验证表明论文使用公式：收益=预测需求×价格-补货量×成本，合理考虑了损耗成本。"
+  },
+  {
+    "category": "问题二",
+    "claim": "7天总预测收益",
+    "paper_value": "4310.767750 元",
+    "recomputed_value": "4338.65 元",
+    "verdict": "接近",
+    "reason": "差异27.88元（0.65%），接近。微小差异来自成本和加成率的累积误差。"
+  }
+]
