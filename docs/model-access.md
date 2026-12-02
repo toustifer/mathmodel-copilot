@@ -12,7 +12,7 @@
 
 1. 在官网注册并创建 API Key。
 2. 在 Windows 上安装 [TokenRand 桌面端](https://tokenrand.top/download)，填入 Key，用它配置 Codex 或 Claude Code。配置可以回滚。
-3. 模型和价格以[模型广场](https://tokenrand.top/model-plaza)当前显示为准，线路状态见[渠道状态](https://tokenrand.top/monitor)。
+3. 计费方式和价格说明见[价格与计费说明](https://tokenrand.top/pricing)，线路状态见[渠道状态](https://tokenrand.top/monitor)。你的 Key 当前能用哪些模型，以 `https://tokenrand.top/v1/models` 返回的列表为准。
 
 其他系统或手动配置时，OpenAI 兼容接口的 Base URL 是 `https://tokenrand.top/v1`，具体写法以官网教程为准。
 

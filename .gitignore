@@ -2,3 +2,9 @@ __pycache__/
 *.pyc
 .venv/
 dist/
+
+# 题面和附件的版权属于竞赛组委会，只留在本地
+examples/*/data/*
+!examples/*/data/.gitkeep
+examples/**/*.pdf
+examples/**/*.xlsx
